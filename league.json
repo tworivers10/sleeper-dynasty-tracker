@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:06:58.950Z",
+  "generated_at": "2026-11-28T20:58:28.130Z",
   "league_id": "1353194300984262656",
   "current_week": 12,
   "nfl_state": {
@@ -785,9 +785,7 @@
         "9508",
         "SF"
       ],
-      "reserve": [
-        "12472"
-      ],
+      "reserve": null,
       "roster_id": 4,
       "settings": {
         "fpts": 1042,
@@ -3671,9 +3669,7 @@
         "9508",
         "SF"
       ],
-      "reserve": [
-        "12472"
-      ],
+      "reserve": null,
       "roster_id": 4,
       "settings": {
         "fpts": 1042,
@@ -3744,12 +3740,12 @@
             "RB"
           ],
           "team": "CLE",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": null,
           "years_exp": 1,
           "starter": false,
           "taxi": false,
-          "reserve": true
+          "reserve": false
         },
         {
           "player_id": "12509",
@@ -4146,6 +4142,18 @@
       ],
       "bench_details": [
         {
+          "player_id": "12472",
+          "full_name": "Raheim Sanders",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 1
+        },
+        {
           "player_id": "12509",
           "full_name": "Tre' Harris",
           "position": "WR",
@@ -4268,20 +4276,7 @@
           "years_exp": 0
         }
       ],
-      "reserve_details": [
-        {
-          "player_id": "12472",
-          "full_name": "Raheim Sanders",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "CLE",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "years_exp": 1
-        }
-      ]
+      "reserve_details": []
     },
     {
       "co_owners": null,
@@ -6051,7 +6046,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 11,
           "starter": false,
           "taxi": false,
@@ -6418,7 +6413,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 11
         },
         {
@@ -8254,7 +8249,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1,
           "starter": true,
           "taxi": false,
@@ -8559,7 +8554,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1
         },
         {
@@ -10391,7 +10386,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 11
     },
     "2747": {
@@ -13330,8 +13325,8 @@
         "RB"
       ],
       "team": "CLE",
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": null,
       "years_exp": 1
     },
     "12474": {
@@ -13775,7 +13770,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 1
     },
     "12527": {
@@ -15445,6 +15440,18 @@
         "K"
       ],
       "team": "LV",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 7
+    },
+    {
+      "player_id": "6268",
+      "full_name": "Matthew Wright",
+      "position": "K",
+      "fantasy_positions": [
+        "K"
+      ],
+      "team": "TEN",
       "status": "Active",
       "injury_status": null,
       "years_exp": 7
@@ -17922,18 +17929,6 @@
       "years_exp": 9
     },
     {
-      "player_id": "10214",
-      "full_name": "Davis Allen",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "LAR",
-      "status": "Active",
-      "injury_status": "Questionable",
-      "years_exp": 3
-    },
-    {
       "player_id": "5906",
       "full_name": "Dawson Knox",
       "position": "TE",
@@ -18204,7 +18199,7 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": "SF",
+      "team": "LAR",
       "status": "Active",
       "injury_status": null,
       "years_exp": 5
@@ -18674,7 +18669,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -19094,7 +19089,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 5
     },
     {
