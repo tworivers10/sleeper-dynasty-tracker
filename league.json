@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:44:22.791Z",
+  "generated_at": "2026-12-06T10:29:04.341Z",
   "league_id": "1353194300984262656",
   "current_week": 13,
   "nfl_state": {
@@ -71,10 +71,6 @@
     "avatar": "9688e52e95bb30d065bc170a6dd09988",
     "company_id": null,
     "league_id": "1353194300984262656",
-    "shard": 43,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -205,23 +201,22 @@
       "pts_allow_7_13": 3,
       "st_ff": 1
     },
-    "last_message_id": "1435042786670817280",
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 43,
+    "sport": "nfl",
+    "last_message_id": "1435220390749147136",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796503371449,
+    "last_message_time": 1796545715562,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1353194300996878336",
+    "last_read_id": null,
     "previous_league_id": "1228871901330296832",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -244,6 +239,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 12
   },
   "users": [
@@ -1139,10 +1139,10 @@
         "13330",
         "13405",
         "1945",
+        "2359",
         "3214",
         "6783",
         "6797",
-        "7527",
         "7569",
         "8110",
         "8112",
@@ -1175,7 +1175,7 @@
       "starters": [
         "8183",
         "12512",
-        "0",
+        "2359",
         "7569",
         "8144",
         "3214",
@@ -7397,10 +7397,10 @@
         "13330",
         "13405",
         "1945",
+        "2359",
         "3214",
         "6783",
         "6797",
-        "7527",
         "7569",
         "8110",
         "8112",
@@ -7433,7 +7433,7 @@
       "starters": [
         "8183",
         "12512",
-        "0",
+        "2359",
         "7569",
         "8144",
         "3214",
@@ -7600,6 +7600,21 @@
           "reserve": false
         },
         {
+          "player_id": "2359",
+          "full_name": "Ameer Abdullah",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 11,
+          "starter": true,
+          "taxi": false,
+          "reserve": false
+        },
+        {
           "player_id": "3214",
           "full_name": "Hunter Henry",
           "position": "TE",
@@ -7640,21 +7655,6 @@
           "status": "Active",
           "injury_status": "Questionable",
           "years_exp": 6,
-          "starter": false,
-          "taxi": false,
-          "reserve": false
-        },
-        {
-          "player_id": "7527",
-          "full_name": "Mac Jones",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "SF",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "years_exp": 5,
           "starter": false,
           "taxi": false,
           "reserve": false
@@ -7808,19 +7808,6 @@
           "starter": false,
           "taxi": false,
           "reserve": false
-        },
-        {
-          "player_id": "0",
-          "full_name": null,
-          "position": null,
-          "fantasy_positions": [],
-          "team": null,
-          "status": null,
-          "injury_status": null,
-          "years_exp": null,
-          "starter": true,
-          "taxi": false,
-          "reserve": false
         }
       ],
       "starter_details": [
@@ -7849,14 +7836,16 @@
           "years_exp": 1
         },
         {
-          "player_id": "0",
-          "full_name": null,
-          "position": null,
-          "fantasy_positions": [],
-          "team": null,
-          "status": null,
+          "player_id": "2359",
+          "full_name": "Ameer Abdullah",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "JAX",
+          "status": "Active",
           "injury_status": null,
-          "years_exp": null
+          "years_exp": 11
         },
         {
           "player_id": "7569",
@@ -8016,18 +8005,6 @@
           "status": "Active",
           "injury_status": "Questionable",
           "years_exp": 6
-        },
-        {
-          "player_id": "7527",
-          "full_name": "Mac Jones",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "SF",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "years_exp": 5
         },
         {
           "player_id": "8110",
@@ -10294,16 +10271,6 @@
     }
   ],
   "player_directory": {
-    "0": {
-      "player_id": "0",
-      "full_name": null,
-      "position": null,
-      "fantasy_positions": [],
-      "team": null,
-      "status": null,
-      "injury_status": null,
-      "years_exp": null
-    },
     "96": {
       "player_id": "96",
       "full_name": "Aaron Rodgers",
@@ -10456,6 +10423,18 @@
         "QB"
       ],
       "team": "NYG",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 11
+    },
+    "2359": {
+      "player_id": "2359",
+      "full_name": "Ameer Abdullah",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "JAX",
       "status": "Active",
       "injury_status": null,
       "years_exp": 11
@@ -16212,6 +16191,18 @@
       "years_exp": 0
     },
     {
+      "player_id": "7527",
+      "full_name": "Mac Jones",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "SF",
+      "status": "Active",
+      "injury_status": "Questionable",
+      "years_exp": 5
+    },
+    {
       "player_id": "2307",
       "full_name": "Marcus Mariota",
       "position": "QB",
@@ -16546,18 +16537,6 @@
       "status": "Active",
       "injury_status": null,
       "years_exp": 1
-    },
-    {
-      "player_id": "2359",
-      "full_name": "Ameer Abdullah",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "JAX",
-      "status": "Active",
-      "injury_status": null,
-      "years_exp": 11
     },
     {
       "player_id": "6323",
@@ -22510,10 +22489,10 @@
         "13330",
         "13405",
         "1945",
+        "2359",
         "3214",
         "6783",
         "6797",
-        "7527",
         "7569",
         "8110",
         "8112",
@@ -22531,7 +22510,7 @@
       "starters": [
         "8183",
         "12512",
-        "0",
+        "2359",
         "7569",
         "8144",
         "3214",
@@ -22554,10 +22533,10 @@
       ],
       "players_points": {
         "1945": 0,
+        "2359": 0,
         "3214": 0,
         "6783": 0,
         "6797": 0,
-        "7527": 0,
         "7569": 0,
         "8110": 0,
         "8112": 0,
@@ -22825,6 +22804,31 @@
     }
   ],
   "transactions": [
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796545715540,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "995179283347808256",
+      "transaction_id": "1435220390656888832",
+      "adds": {
+        "2359": 9
+      },
+      "consenter_ids": [
+        9
+      ],
+      "drops": {
+        "7527": 9
+      },
+      "roster_ids": [
+        9
+      ],
+      "status_updated": 1796545715540,
+      "waiver_budget": []
+    },
     {
       "status": "complete",
       "type": "free_agent",
