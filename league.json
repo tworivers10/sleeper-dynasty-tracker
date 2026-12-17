@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:12:51.738Z",
+  "generated_at": "2026-12-17T06:01:00.398Z",
   "league_id": "1353194300984262656",
   "current_week": 15,
   "nfl_state": {
@@ -71,10 +71,6 @@
     "avatar": "9688e52e95bb30d065bc170a6dd09988",
     "company_id": null,
     "league_id": "1353194300984262656",
-    "shard": 43,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -205,6 +201,10 @@
       "pts_allow_7_13": 3,
       "st_ff": 1
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 43,
+    "sport": "nfl",
     "last_message_id": "1439023560415809536",
     "draft_id": "1353194300996878336",
     "last_author_avatar": null,
@@ -217,6 +217,11 @@
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1228871901330296832",
+    "bracket_id": 1438811909611606000,
+    "bracket_overrides_id": 1438785692296568800,
+    "group_id": null,
+    "loser_bracket_id": 1438811909653549000,
+    "loser_bracket_overrides_id": 1438785692342685700,
     "roster_positions": [
       "QB",
       "RB",
@@ -239,11 +244,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438811909611606000,
-    "bracket_overrides_id": 1438785692296568800,
-    "group_id": null,
-    "loser_bracket_id": 1438811909653549000,
-    "loser_bracket_overrides_id": 1438785692342685700,
     "total_rosters": 12
   },
   "users": [
