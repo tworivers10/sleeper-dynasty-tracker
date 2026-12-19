@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:29:28.437Z",
+  "generated_at": "2026-12-19T22:13:39.016Z",
   "league_id": "1353194300984262656",
   "current_week": 15,
   "nfl_state": {
@@ -668,7 +668,7 @@
         "11632",
         "8131",
         "11646",
-        "12518",
+        "7525",
         "12185",
         "GB"
       ],
@@ -2237,7 +2237,7 @@
         "11632",
         "8131",
         "11646",
-        "12518",
+        "7525",
         "12185",
         "GB"
       ],
@@ -2334,7 +2334,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 1,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -2574,7 +2574,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 5,
-          "starter": false,
+          "starter": true,
           "taxi": false,
           "reserve": false
         },
@@ -2725,16 +2725,16 @@
           "years_exp": 2
         },
         {
-          "player_id": "12518",
-          "full_name": "Tyler Warren",
-          "position": "TE",
+          "player_id": "7525",
+          "full_name": "DeVonta Smith",
+          "position": "WR",
           "fantasy_positions": [
-            "TE"
+            "WR"
           ],
-          "team": "IND",
+          "team": "PHI",
           "status": "Active",
           "injury_status": null,
-          "years_exp": 1
+          "years_exp": 5
         },
         {
           "player_id": "12185",
@@ -2782,6 +2782,18 @@
             "RB"
           ],
           "team": "HOU",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 1
+        },
+        {
+          "player_id": "12518",
+          "full_name": "Tyler Warren",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "IND",
           "status": "Active",
           "injury_status": null,
           "years_exp": 1
@@ -2869,18 +2881,6 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 8
-        },
-        {
-          "player_id": "7525",
-          "full_name": "DeVonta Smith",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "PHI",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 5
         }
       ],
       "taxi_details": [
@@ -5435,7 +5435,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3,
           "starter": true,
           "taxi": false,
@@ -5479,7 +5479,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3
         },
         {
@@ -6121,7 +6121,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5,
           "starter": true,
           "taxi": false,
@@ -6327,7 +6327,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5
         },
         {
@@ -11706,7 +11706,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 5
     },
     "7670": {
@@ -12029,8 +12029,8 @@
         "RB"
       ],
       "team": "ATL",
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": null,
       "years_exp": 4
     },
     "8155": {
@@ -12053,8 +12053,8 @@
         "QB"
       ],
       "team": "MIA",
-      "status": "Inactive",
-      "injury_status": null,
+      "status": "Active",
+      "injury_status": "Questionable",
       "years_exp": 4
     },
     "8167": {
@@ -12474,7 +12474,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 3
     },
     "9754": {
@@ -14047,7 +14047,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": "IR",
+      "injury_status": null,
       "years_exp": 1
     },
     "12713": {
@@ -15657,7 +15657,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": "IR",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -15897,7 +15897,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -16309,6 +16309,18 @@
       "years_exp": 5
     },
     {
+      "player_id": "8161",
+      "full_name": "Malik Willis",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "MIA",
+      "status": "Active",
+      "injury_status": "Questionable",
+      "years_exp": 4
+    },
+    {
       "player_id": "2307",
       "full_name": "Marcus Mariota",
       "position": "QB",
@@ -16353,7 +16365,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 9
     },
     {
@@ -16679,6 +16691,18 @@
       "status": "Active",
       "injury_status": null,
       "years_exp": 3
+    },
+    {
+      "player_id": "8154",
+      "full_name": "Brian Robinson Jr.",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "ATL",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 4
     },
     {
       "player_id": "11186",
@@ -17133,7 +17157,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -17493,7 +17517,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 6
     },
     {
@@ -18265,18 +18289,6 @@
       "years_exp": 0
     },
     {
-      "player_id": "7531",
-      "full_name": "Feleipe Franks",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "CAR",
-      "status": "Active",
-      "injury_status": "Out",
-      "years_exp": 5
-    },
-    {
       "player_id": "5985",
       "full_name": "Foster Moreau",
       "position": "TE",
@@ -18347,6 +18359,18 @@
       "status": "Active",
       "injury_status": null,
       "years_exp": 6
+    },
+    {
+      "player_id": "13712",
+      "full_name": "Hayden Large",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "CHI",
+      "status": "Active",
+      "injury_status": "Questionable",
+      "years_exp": 0
     },
     {
       "player_id": "12389",
@@ -20013,7 +20037,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 11
     },
     {
@@ -20089,18 +20113,6 @@
       "years_exp": 6
     },
     {
-      "player_id": "11629",
-      "full_name": "Devontez Walker",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "BAL",
-      "status": "Active",
-      "injury_status": "Out",
-      "years_exp": 2
-    },
-    {
       "player_id": "13621",
       "full_name": "Dillon Bell",
       "position": "WR",
@@ -20159,18 +20171,6 @@
       "status": "Active",
       "injury_status": null,
       "years_exp": 1
-    },
-    {
-      "player_id": "7587",
-      "full_name": "Dyami Brown",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "WAS",
-      "status": "Active",
-      "injury_status": "Out",
-      "years_exp": 5
     },
     {
       "player_id": "11474",
@@ -20445,7 +20445,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 3
     },
     {
@@ -21955,7 +21955,7 @@
   ],
   "current_matchups": [
     {
-      "points": 3.3,
+      "points": 5.9,
       "players": [
         "11579",
         "11610",
@@ -22000,7 +22000,7 @@
       ],
       "starters_points": [
         0,
-        0,
+        2.6,
         0,
         3.3,
         0,
@@ -22014,7 +22014,7 @@
         "1479": 3.3,
         "3271": 0,
         "4046": 0,
-        "4866": 0,
+        "4866": 2.6,
         "5849": 0,
         "5859": 0,
         "7021": 0,
@@ -22039,7 +22039,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 2,
       "players": [
         "11557",
         "11632",
@@ -22079,7 +22079,7 @@
         "11632",
         "8131",
         "11646",
-        "12518",
+        "7525",
         "12185",
         "GB"
       ],
@@ -22091,7 +22091,7 @@
         0,
         0,
         0,
-        0,
+        2,
         0,
         0
       ],
@@ -22103,11 +22103,11 @@
         "5927": 0,
         "6813": 0,
         "6904": 0,
-        "7525": 0,
+        "7525": 2,
         "7547": 0,
         "8131": 0,
         "9224": 0,
-        "11557": 0,
+        "11557": 1.56,
         "11632": 0,
         "11646": 0,
         "12185": 0,
@@ -22281,7 +22281,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 10,
       "players": [
         "10213",
         "10218",
@@ -22332,7 +22332,7 @@
         0,
         0,
         0,
-        0
+        10
       ],
       "players_points": {
         "4066": 0,
@@ -22357,7 +22357,7 @@
         "13279": 0,
         "13320": 0,
         "LAC": 11,
-        "PHI": 0
+        "PHI": 10
       }
     },
     {
@@ -22440,7 +22440,7 @@
         "13296": 0,
         "13298": 0,
         "13317": 0,
-        "13349": 0,
+        "13349": 2.6,
         "DET": 0
       }
     },
@@ -22781,7 +22781,7 @@
       }
     },
     {
-      "points": 37.7,
+      "points": 46.7,
       "players": [
         "11533",
         "11563",
@@ -22832,7 +22832,7 @@
         0,
         9.5,
         0,
-        0
+        9
       ],
       "players_points": {
         "1466": 0,
@@ -22857,7 +22857,7 @@
         "12787": 0,
         "13301": 0,
         "13380": 0,
-        "SEA": 0
+        "SEA": 9
       }
     },
     {
@@ -22936,7 +22936,7 @@
         "13287": 0,
         "13289": 0,
         "13293": 0,
-        "13294": 0,
+        "13294": 2.3,
         "CIN": 0
       }
     }
