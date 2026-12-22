@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:00:15.768Z",
+  "generated_at": "2026-12-22T16:52:44.606Z",
   "league_id": "1353194300984262656",
   "current_week": 16,
   "nfl_state": {
@@ -950,10 +950,10 @@
         "9753",
         "12489",
         "11635",
-        "12718",
+        "13296",
         "5001",
         "13298",
-        "13296",
+        "11783",
         "11786",
         "DET"
       ],
@@ -1096,16 +1096,16 @@
         "wins": 5
       },
       "starters": [
-        "4892",
-        "7594",
-        "9509",
-        "8137",
-        "2216",
-        "4144",
-        "3198",
-        "12533",
-        "8259",
-        "DEN"
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
       ],
       "taxi": [
         "12670",
@@ -5068,10 +5068,10 @@
         "9753",
         "12489",
         "11635",
-        "12718",
+        "13296",
         "5001",
         "13298",
-        "13296",
+        "11783",
         "11786",
         "DET"
       ],
@@ -5152,7 +5152,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 2,
-          "starter": false,
+          "starter": true,
           "taxi": false,
           "reserve": false
         },
@@ -5242,7 +5242,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 1,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -5507,16 +5507,16 @@
           "years_exp": 2
         },
         {
-          "player_id": "12718",
-          "full_name": "Konata Mumpfield",
+          "player_id": "13296",
+          "full_name": "Caleb Douglas",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "LAR",
+          "team": "MIA",
           "status": "Active",
           "injury_status": null,
-          "years_exp": 1
+          "years_exp": 0
         },
         {
           "player_id": "5001",
@@ -5543,16 +5543,16 @@
           "years_exp": 0
         },
         {
-          "player_id": "13296",
-          "full_name": "Caleb Douglas",
+          "player_id": "11783",
+          "full_name": "Ryan Flournoy",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "MIA",
+          "team": "DAL",
           "status": "Active",
           "injury_status": null,
-          "years_exp": 0
+          "years_exp": 2
         },
         {
           "player_id": "11786",
@@ -5605,18 +5605,6 @@
           "years_exp": 3
         },
         {
-          "player_id": "11783",
-          "full_name": "Ryan Flournoy",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 2
-        },
-        {
           "player_id": "12504",
           "full_name": "Kaleb Johnson",
           "position": "RB",
@@ -5648,6 +5636,18 @@
             "WR"
           ],
           "team": "NE",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 1
+        },
+        {
+          "player_id": "12718",
+          "full_name": "Konata Mumpfield",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "LAR",
           "status": "Active",
           "injury_status": null,
           "years_exp": 1
@@ -6611,16 +6611,16 @@
         "wins": 5
       },
       "starters": [
-        "4892",
-        "7594",
-        "9509",
-        "8137",
-        "2216",
-        "4144",
-        "3198",
-        "12533",
-        "8259",
-        "DEN"
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
       ],
       "taxi": [
         "12670",
@@ -6699,7 +6699,7 @@
           "status": "Active",
           "injury_status": "Questionable",
           "years_exp": 1,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6804,7 +6804,7 @@
           "status": "Active",
           "injury_status": "Out",
           "years_exp": 12,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6819,7 +6819,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 10,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6834,7 +6834,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 9,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6864,7 +6864,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 8,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6909,7 +6909,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 5,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6924,7 +6924,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 4,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6954,7 +6954,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 4,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6984,7 +6984,7 @@
           "status": "Active",
           "injury_status": "Questionable",
           "years_exp": 3,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6999,6 +6999,19 @@
           "status": null,
           "injury_status": null,
           "years_exp": null,
+          "starter": false,
+          "taxi": false,
+          "reserve": false
+        },
+        {
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "years_exp": null,
           "starter": true,
           "taxi": false,
           "reserve": false
@@ -7006,121 +7019,101 @@
       ],
       "starter_details": [
         {
-          "player_id": "4892",
-          "full_name": "Baker Mayfield",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "TB",
-          "status": "Active",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "years_exp": 8
+          "years_exp": null
         },
         {
-          "player_id": "7594",
-          "full_name": "Chuba Hubbard",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "CAR",
-          "status": "Active",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "years_exp": 5
+          "years_exp": null
         },
         {
-          "player_id": "9509",
-          "full_name": "Bijan Robinson",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "years_exp": 3
-        },
-        {
-          "player_id": "8137",
-          "full_name": "George Pickens",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "DAL",
-          "status": "Active",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "years_exp": 4
+          "years_exp": null
         },
         {
-          "player_id": "2216",
-          "full_name": "Mike Evans",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "SF",
-          "status": "Active",
-          "injury_status": "Out",
-          "years_exp": 12
-        },
-        {
-          "player_id": "4144",
-          "full_name": "Jonnu Smith",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "GB",
-          "status": "Active",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "years_exp": 9
+          "years_exp": null
         },
         {
-          "player_id": "3198",
-          "full_name": "Derrick Henry",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "BAL",
-          "status": "Active",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "years_exp": 10
+          "years_exp": null
         },
         {
-          "player_id": "12533",
-          "full_name": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "years_exp": 1
-        },
-        {
-          "player_id": "8259",
-          "full_name": "Cameron Dicker",
-          "position": "K",
-          "fantasy_positions": [
-            "K"
-          ],
-          "team": "LAC",
-          "status": "Active",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "years_exp": 4
+          "years_exp": null
         },
         {
-          "player_id": "DEN",
-          "full_name": "Denver Broncos",
-          "position": "DEF",
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "team": "DEN",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "years_exp": null
+        },
+        {
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "years_exp": null
+        },
+        {
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "years_exp": null
+        },
+        {
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
           "status": null,
           "injury_status": null,
           "years_exp": null
@@ -7164,6 +7157,18 @@
           "years_exp": 1
         },
         {
+          "player_id": "12533",
+          "full_name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "years_exp": 1
+        },
+        {
           "player_id": "13285",
           "full_name": "Malachi Fields",
           "position": "WR",
@@ -7188,6 +7193,42 @@
           "years_exp": 0
         },
         {
+          "player_id": "2216",
+          "full_name": "Mike Evans",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "SF",
+          "status": "Active",
+          "injury_status": "Out",
+          "years_exp": 12
+        },
+        {
+          "player_id": "3198",
+          "full_name": "Derrick Henry",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "BAL",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 10
+        },
+        {
+          "player_id": "4144",
+          "full_name": "Jonnu Smith",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 9
+        },
+        {
           "player_id": "421",
           "full_name": "Matthew Stafford",
           "position": "QB",
@@ -7198,6 +7239,18 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 17
+        },
+        {
+          "player_id": "4892",
+          "full_name": "Baker Mayfield",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 8
         },
         {
           "player_id": "5045",
@@ -7224,6 +7277,30 @@
           "years_exp": 7
         },
         {
+          "player_id": "7594",
+          "full_name": "Chuba Hubbard",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 5
+        },
+        {
+          "player_id": "8137",
+          "full_name": "George Pickens",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 4
+        },
+        {
           "player_id": "8205",
           "full_name": "Isiah Pacheco",
           "position": "RB",
@@ -7233,6 +7310,18 @@
           "team": "DET",
           "status": "Active",
           "injury_status": "Out",
+          "years_exp": 4
+        },
+        {
+          "player_id": "8259",
+          "full_name": "Cameron Dicker",
+          "position": "K",
+          "fantasy_positions": [
+            "K"
+          ],
+          "team": "LAC",
+          "status": "Active",
+          "injury_status": null,
           "years_exp": 4
         },
         {
@@ -7246,6 +7335,30 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 4
+        },
+        {
+          "player_id": "9509",
+          "full_name": "Bijan Robinson",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "years_exp": 3
+        },
+        {
+          "player_id": "DEN",
+          "full_name": "Denver Broncos",
+          "position": "DEF",
+          "fantasy_positions": [
+            "DEF"
+          ],
+          "team": "DEN",
+          "status": null,
+          "injury_status": null,
+          "years_exp": null
         }
       ],
       "taxi_details": [
@@ -11269,7 +11382,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "MIN",
       "status": "Active",
       "injury_status": null,
       "years_exp": 7
@@ -11667,7 +11780,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "NA",
       "years_exp": 5
     },
     "7588": {
@@ -20026,6 +20139,18 @@
       "years_exp": 1
     },
     {
+      "player_id": "6149",
+      "full_name": "Darius Slayton",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "MIN",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 7
+    },
+    {
       "player_id": "7090",
       "full_name": "Darnell Mooney",
       "position": "WR",
@@ -21330,7 +21455,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "NA",
       "years_exp": 5
     },
     {
@@ -21778,7 +21903,7 @@
       "years_exp": 9
     }
   ],
-  "waiver_wire_count": 548,
+  "waiver_wire_count": 549,
   "traded_picks": [
     {
       "round": 1,
@@ -22442,10 +22567,10 @@
         "9753",
         "12489",
         "11635",
-        "12718",
+        "13296",
         "5001",
         "13298",
-        "13296",
+        "11783",
         "11786",
         "DET"
       ],
@@ -22608,16 +22733,16 @@
       "custom_points": null,
       "matchup_id": null,
       "starters": [
-        "4892",
-        "7594",
-        "9509",
-        "8137",
-        "2216",
-        "4144",
-        "3198",
-        "12533",
-        "8259",
-        "DEN"
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
       ],
       "starters_points": [
         0,
