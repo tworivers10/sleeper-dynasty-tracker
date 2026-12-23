@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:28:38.992Z",
+  "generated_at": "2026-12-23T10:14:34.595Z",
   "league_id": "1353194300984262656",
   "current_week": 16,
   "nfl_state": {
@@ -10,7 +10,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 15,
+    "display_week": 16,
     "league_create_season": "2027",
     "season_has_scores": true
   },
@@ -63,7 +63,7 @@
       "trade_review_days": 1,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 15,
+      "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 25
@@ -71,6 +71,11 @@
     "avatar": "9688e52e95bb30d065bc170a6dd09988",
     "company_id": null,
     "league_id": "1353194300984262656",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 43,
+    "last_message_id": "1441375568439283712",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -201,11 +206,6 @@
       "pts_allow_7_13": 3,
       "st_ff": 1
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 43,
-    "sport": "nfl",
-    "last_message_id": "1440525394464763904",
     "draft_id": "1353194300996878336",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -213,12 +213,15 @@
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797810527010,
+    "last_message_time": 1798013224280,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1228871901330296832",
     "bracket_id": 1438811909611606000,
     "bracket_overrides_id": 1438785692296568800,
+    "group_id": null,
+    "loser_bracket_id": 1438811909653549000,
+    "loser_bracket_overrides_id": 1438785692342685700,
     "roster_positions": [
       "QB",
       "RB",
@@ -241,9 +244,6 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
-    "loser_bracket_id": 1438811909653549000,
-    "loser_bracket_overrides_id": 1438785692342685700,
     "total_rosters": 12
   },
   "users": [
@@ -580,7 +580,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 58,
-        "waiver_position": 9,
+        "waiver_position": 7,
         "wins": 6
       },
       "starters": [
@@ -657,7 +657,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 41,
-        "waiver_position": 12,
+        "waiver_position": 10,
         "wins": 7
       },
       "starters": [
@@ -942,7 +942,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 47,
-        "waiver_position": 8,
+        "waiver_position": 6,
         "wins": 3
       },
       "starters": [
@@ -977,7 +977,6 @@
         "11566",
         "11576",
         "11604",
-        "11792",
         "11834",
         "12540",
         "13278",
@@ -990,6 +989,7 @@
         "4983",
         "5846",
         "5850",
+        "6083",
         "6790",
         "7600",
         "7611",
@@ -1016,8 +1016,8 @@
         "ppts_decimal": 68,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 87,
-        "waiver_position": 6,
+        "waiver_budget_used": 94,
+        "waiver_position": 11,
         "wins": 9
       },
       "starters": [
@@ -1029,7 +1029,7 @@
         "11604",
         "8228",
         "7611",
-        "11792",
+        "0",
         "TB"
       ],
       "taxi": [
@@ -1092,7 +1092,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 39,
-        "waiver_position": 11,
+        "waiver_position": 9,
         "wins": 5
       },
       "starters": [
@@ -1203,6 +1203,7 @@
         "11637",
         "12469",
         "12495",
+        "12498",
         "12514",
         "12526",
         "13275",
@@ -1220,8 +1221,7 @@
         "9484",
         "9487",
         "9493",
-        "MIN",
-        "NYJ"
+        "MIN"
       ],
       "reserve": [
         "9226",
@@ -1238,8 +1238,8 @@
         "ppts_decimal": 16,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 78,
-        "waiver_position": 7,
+        "waiver_budget_used": 80,
+        "waiver_position": 12,
         "wins": 10
       },
       "starters": [
@@ -1252,7 +1252,7 @@
         "8134",
         "9487",
         "3451",
-        "NYJ"
+        "0"
       ],
       "taxi": [
         "13275",
@@ -1312,7 +1312,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 30,
-        "waiver_position": 10,
+        "waiver_position": 8,
         "wins": 10
       },
       "starters": [
@@ -1464,7 +1464,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 58,
-        "waiver_position": 9,
+        "waiver_position": 7,
         "wins": 6
       },
       "starters": [
@@ -1600,7 +1600,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -1720,7 +1720,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 8,
           "starter": true,
           "taxi": false,
@@ -1884,7 +1884,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 8
         },
         {
@@ -2116,7 +2116,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0
         },
         {
@@ -2226,7 +2226,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 41,
-        "waiver_position": 12,
+        "waiver_position": 10,
         "wins": 7
       },
       "starters": [
@@ -2257,7 +2257,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "years_exp": 2,
           "starter": false,
           "taxi": false,
@@ -2347,7 +2347,7 @@
           ],
           "team": "IND",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -2407,7 +2407,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -2572,7 +2572,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5,
           "starter": true,
           "taxi": false,
@@ -2587,7 +2587,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 5,
           "starter": true,
           "taxi": false,
@@ -2685,7 +2685,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 5
         },
         {
@@ -2733,7 +2733,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5
         },
         {
@@ -2771,7 +2771,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "years_exp": 2
         },
         {
@@ -2807,7 +2807,7 @@
           ],
           "team": "IND",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1
         },
         {
@@ -2893,7 +2893,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 0
         },
         {
@@ -3072,7 +3072,7 @@
           ],
           "team": "TB",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 2,
           "starter": false,
           "taxi": false,
@@ -3162,7 +3162,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 8,
           "starter": false,
           "taxi": false,
@@ -3237,7 +3237,7 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 5,
           "starter": false,
           "taxi": false,
@@ -3508,7 +3508,7 @@
           ],
           "team": "TB",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 2
         },
         {
@@ -3520,7 +3520,7 @@
           ],
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 8
         },
         {
@@ -3544,7 +3544,7 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 5
         },
         {
@@ -3727,7 +3727,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 2,
           "starter": false,
           "taxi": false,
@@ -3757,7 +3757,7 @@
           ],
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -4166,7 +4166,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 2
         },
         {
@@ -4178,7 +4178,7 @@
           ],
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1
         },
         {
@@ -4400,7 +4400,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3,
           "starter": false,
           "taxi": false,
@@ -4490,7 +4490,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -4550,7 +4550,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 0,
           "starter": true,
           "taxi": false,
@@ -4610,7 +4610,7 @@
           ],
           "team": "KC",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 9,
           "starter": false,
           "taxi": false,
@@ -4685,7 +4685,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 3,
           "starter": false,
           "taxi": false,
@@ -4768,7 +4768,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 0
         },
         {
@@ -4866,7 +4866,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3
         },
         {
@@ -4902,7 +4902,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1
         },
         {
@@ -4926,7 +4926,7 @@
           ],
           "team": "KC",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 9
         },
         {
@@ -4950,7 +4950,7 @@
           ],
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 3
         },
         {
@@ -5060,7 +5060,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 47,
-        "waiver_position": 8,
+        "waiver_position": 6,
         "wins": 3
       },
       "starters": [
@@ -5435,7 +5435,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 3,
           "starter": true,
           "taxi": false,
@@ -5479,7 +5479,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 3
         },
         {
@@ -5780,7 +5780,6 @@
         "11566",
         "11576",
         "11604",
-        "11792",
         "11834",
         "12540",
         "13278",
@@ -5793,6 +5792,7 @@
         "4983",
         "5846",
         "5850",
+        "6083",
         "6790",
         "7600",
         "7611",
@@ -5819,8 +5819,8 @@
         "ppts_decimal": 68,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 87,
-        "waiver_position": 6,
+        "waiver_budget_used": 94,
+        "waiver_position": 11,
         "wins": 9
       },
       "starters": [
@@ -5832,7 +5832,7 @@
         "11604",
         "8228",
         "7611",
-        "11792",
+        "0",
         "TB"
       ],
       "taxi": [
@@ -5851,7 +5851,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 2,
           "starter": false,
           "taxi": false,
@@ -5880,21 +5880,6 @@
             "TE"
           ],
           "team": "LV",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 2,
-          "starter": true,
-          "taxi": false,
-          "reserve": false
-        },
-        {
-          "player_id": "11792",
-          "full_name": "Will Reichard",
-          "position": "K",
-          "fantasy_positions": [
-            "K"
-          ],
-          "team": "MIN",
           "status": "Active",
           "injury_status": null,
           "years_exp": 2,
@@ -5956,7 +5941,7 @@
           ],
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -6079,6 +6064,21 @@
           "injury_status": "Questionable",
           "years_exp": 7,
           "starter": true,
+          "taxi": false,
+          "reserve": false
+        },
+        {
+          "player_id": "6083",
+          "full_name": "Matt Gay",
+          "position": "K",
+          "fantasy_positions": [
+            "K"
+          ],
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 7,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6231,6 +6231,19 @@
           "starter": true,
           "taxi": false,
           "reserve": false
+        },
+        {
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
+          "injury_status": null,
+          "years_exp": null,
+          "starter": true,
+          "taxi": false,
+          "reserve": false
         }
       ],
       "starter_details": [
@@ -6331,16 +6344,14 @@
           "years_exp": 5
         },
         {
-          "player_id": "11792",
-          "full_name": "Will Reichard",
-          "position": "K",
-          "fantasy_positions": [
-            "K"
-          ],
-          "team": "MIN",
-          "status": "Active",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
+          "status": null,
           "injury_status": null,
-          "years_exp": 2
+          "years_exp": null
         },
         {
           "player_id": "TB",
@@ -6365,7 +6376,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 2
         },
         {
@@ -6424,6 +6435,18 @@
             "WR"
           ],
           "team": "PIT",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 7
+        },
+        {
+          "player_id": "6083",
+          "full_name": "Matt Gay",
+          "position": "K",
+          "fantasy_positions": [
+            "K"
+          ],
+          "team": "LV",
           "status": "Active",
           "injury_status": null,
           "years_exp": 7
@@ -6499,7 +6522,7 @@
           ],
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0
         },
         {
@@ -6607,7 +6630,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 39,
-        "waiver_position": 11,
+        "waiver_position": 9,
         "wins": 5
       },
       "starters": [
@@ -6682,7 +6705,7 @@
           ],
           "team": "CHI",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -6697,7 +6720,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -6802,7 +6825,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 12,
           "starter": false,
           "taxi": false,
@@ -6937,7 +6960,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 4,
           "starter": false,
           "taxi": false,
@@ -7153,7 +7176,7 @@
           ],
           "team": "CHI",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1
         },
         {
@@ -7165,7 +7188,7 @@
           ],
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1
         },
         {
@@ -7201,7 +7224,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 12
         },
         {
@@ -7309,7 +7332,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 4
         },
         {
@@ -7568,7 +7591,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -7659,7 +7682,7 @@
           ],
           "team": "PIT",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 12,
           "starter": false,
           "taxi": false,
@@ -7734,7 +7757,7 @@
           ],
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 4,
           "starter": false,
           "taxi": false,
@@ -7749,7 +7772,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 4,
           "starter": true,
           "taxi": false,
@@ -7966,7 +7989,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 4
         },
         {
@@ -8028,7 +8051,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 1
         },
         {
@@ -8053,7 +8076,7 @@
           ],
           "team": "PIT",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 12
         },
         {
@@ -8101,7 +8124,7 @@
           ],
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "years_exp": 4
         },
         {
@@ -8199,6 +8222,7 @@
         "11637",
         "12469",
         "12495",
+        "12498",
         "12514",
         "12526",
         "13275",
@@ -8216,8 +8240,7 @@
         "9484",
         "9487",
         "9493",
-        "MIN",
-        "NYJ"
+        "MIN"
       ],
       "reserve": [
         "9226",
@@ -8234,8 +8257,8 @@
         "ppts_decimal": 16,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 78,
-        "waiver_position": 7,
+        "waiver_budget_used": 80,
+        "waiver_position": 12,
         "wins": 10
       },
       "starters": [
@@ -8248,7 +8271,7 @@
         "8134",
         "9487",
         "3451",
-        "NYJ"
+        "0"
       ],
       "taxi": [
         "13275",
@@ -8340,7 +8363,22 @@
           ],
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
+          "years_exp": 1,
+          "starter": false,
+          "taxi": false,
+          "reserve": false
+        },
+        {
+          "player_id": "12498",
+          "full_name": "Mason Taylor",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -8385,7 +8423,7 @@
           ],
           "team": "LAR",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -8617,13 +8655,11 @@
           "reserve": false
         },
         {
-          "player_id": "NYJ",
-          "full_name": "New York Jets",
-          "position": "DEF",
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "team": "NYJ",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
           "status": null,
           "injury_status": null,
           "years_exp": null,
@@ -8742,13 +8778,11 @@
           "years_exp": 10
         },
         {
-          "player_id": "NYJ",
-          "full_name": "New York Jets",
-          "position": "DEF",
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "team": "NYJ",
+          "player_id": "0",
+          "full_name": null,
+          "position": null,
+          "fantasy_positions": [],
+          "team": null,
           "status": null,
           "injury_status": null,
           "years_exp": null
@@ -8800,7 +8834,19 @@
           ],
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
+          "years_exp": 1
+        },
+        {
+          "player_id": "12498",
+          "full_name": "Mason Taylor",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
           "years_exp": 1
         },
         {
@@ -8886,7 +8932,7 @@
           ],
           "team": "LAR",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0
         },
         {
@@ -8993,7 +9039,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 30,
-        "waiver_position": 10,
+        "waiver_position": 8,
         "wins": 10
       },
       "starters": [
@@ -9067,7 +9113,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 2,
           "starter": false,
           "taxi": false,
@@ -9515,7 +9561,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 2
         },
         {
@@ -9887,7 +9933,7 @@
           ],
           "team": "PIT",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -9977,7 +10023,7 @@
           ],
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 7,
           "starter": false,
           "taxi": false,
@@ -10287,7 +10333,7 @@
           ],
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 7
         },
         {
@@ -10337,7 +10383,7 @@
           ],
           "team": "PIT",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "years_exp": 0
         }
       ],
@@ -10460,7 +10506,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 12
     },
     "2020": {
@@ -10496,7 +10542,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 12
     },
     "2306": {
@@ -10544,7 +10590,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 11
     },
     "2747": {
@@ -10928,7 +10974,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 9
     },
     "4381": {
@@ -10976,7 +11022,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 8
     },
     "4881": {
@@ -11132,7 +11178,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 8
     },
     "5045": {
@@ -11336,7 +11382,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 7
     },
     "6039": {
@@ -11624,7 +11670,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 6
     },
     "7523": {
@@ -11636,7 +11682,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 5
     },
     "7525": {
@@ -11648,7 +11694,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 5
     },
     "7526": {
@@ -11708,7 +11754,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 5
     },
     "7553": {
@@ -11912,7 +11958,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 4
     },
     "8111": {
@@ -11936,7 +11982,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 4
     },
     "8121": {
@@ -12260,7 +12306,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 4
     },
     "8210": {
@@ -12560,7 +12606,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 3
     },
     "9506": {
@@ -12620,7 +12666,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 3
     },
     "9754": {
@@ -12704,7 +12750,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 3
     },
     "10219": {
@@ -12896,7 +12942,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "years_exp": 2
     },
     "11559": {
@@ -12968,7 +13014,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 2
     },
     "11569": {
@@ -13052,7 +13098,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 2
     },
     "11583": {
@@ -13076,7 +13122,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 2
     },
     "11586": {
@@ -13376,7 +13422,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "years_exp": 2
     },
     "11655": {
@@ -13400,7 +13446,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 2
     },
     "11783": {
@@ -13592,7 +13638,7 @@
       ],
       "team": "LV",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     "12484": {
@@ -13700,7 +13746,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     "12496": {
@@ -13784,7 +13830,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     "12504": {
@@ -13856,7 +13902,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     "12510": {
@@ -13880,7 +13926,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     "12514": {
@@ -13904,7 +13950,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     "12518": {
@@ -13916,7 +13962,7 @@
       ],
       "team": "IND",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 1
     },
     "12519": {
@@ -14049,7 +14095,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 1
     },
     "12534": {
@@ -14109,7 +14155,7 @@
       ],
       "team": "LV",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     "12542": {
@@ -14241,7 +14287,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     "13264": {
@@ -14325,7 +14371,7 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     "13276": {
@@ -14373,7 +14419,7 @@
       ],
       "team": "TEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 0
     },
     "13281": {
@@ -14457,7 +14503,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     "13293": {
@@ -14541,7 +14587,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     "13305": {
@@ -14565,7 +14611,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 0
     },
     "13311": {
@@ -14769,7 +14815,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     "13403": {
@@ -14781,7 +14827,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     "13405": {
@@ -14865,7 +14911,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     "13424": {
@@ -14937,7 +14983,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     "13968": {
@@ -15108,18 +15154,6 @@
       "injury_status": null,
       "years_exp": null
     },
-    "NYJ": {
-      "player_id": "NYJ",
-      "full_name": "New York Jets",
-      "position": "DEF",
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "team": "NYJ",
-      "status": null,
-      "injury_status": null,
-      "years_exp": null
-    },
     "SEA": {
       "player_id": "SEA",
       "full_name": "Seattle Seahawks",
@@ -15140,6 +15174,18 @@
         "DEF"
       ],
       "team": "CIN",
+      "status": null,
+      "injury_status": null,
+      "years_exp": null
+    },
+    "NYJ": {
+      "player_id": "NYJ",
+      "full_name": "New York Jets",
+      "position": "DEF",
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "team": "NYJ",
       "status": null,
       "injury_status": null,
       "years_exp": null
@@ -15483,6 +15529,18 @@
       "years_exp": null
     },
     {
+      "player_id": "NYJ",
+      "full_name": "NYJ D/ST",
+      "position": "DEF",
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "team": "NYJ",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": null
+    },
+    {
       "player_id": "TEN",
       "full_name": "TEN D/ST",
       "position": "DEF",
@@ -15635,7 +15693,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -15735,18 +15793,6 @@
       "years_exp": 0
     },
     {
-      "player_id": "6083",
-      "full_name": "Matt Gay",
-      "position": "K",
-      "fantasy_positions": [
-        "K"
-      ],
-      "team": "LV",
-      "status": "Active",
-      "injury_status": null,
-      "years_exp": 7
-    },
-    {
       "player_id": "5230",
       "full_name": "Michael Badgley",
       "position": "K",
@@ -15807,6 +15853,18 @@
       "years_exp": 10
     },
     {
+      "player_id": "11792",
+      "full_name": "Will Reichard",
+      "position": "K",
+      "fantasy_positions": [
+        "K"
+      ],
+      "team": "MIN",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 2
+    },
+    {
       "player_id": "4683",
       "full_name": "Aaron Bailey",
       "position": "QB",
@@ -15851,7 +15909,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -15911,7 +15969,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -15971,7 +16029,7 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 10
     },
     {
@@ -15995,7 +16053,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 14
     },
     {
@@ -16031,7 +16089,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -16103,7 +16161,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 7
     },
     {
@@ -16127,7 +16185,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -16151,7 +16209,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -16175,7 +16233,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -16199,7 +16257,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 7
     },
     {
@@ -16307,7 +16365,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -16319,7 +16377,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 18
     },
     {
@@ -16355,7 +16413,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 2
     },
     {
@@ -16379,7 +16437,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -16475,7 +16533,7 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -16499,7 +16557,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 9
     },
     {
@@ -16547,7 +16605,7 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 5
     },
     {
@@ -16595,7 +16653,7 @@
       ],
       "team": "IND",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 5
     },
     {
@@ -16655,7 +16713,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -17039,7 +17097,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -17267,7 +17325,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -17507,7 +17565,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "years_exp": 2
     },
     {
@@ -17687,7 +17745,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -17735,7 +17793,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 6
     },
     {
@@ -18143,7 +18201,7 @@
       ],
       "team": "LV",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -18227,7 +18285,7 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -18287,7 +18345,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 11
     },
     {
@@ -18371,7 +18429,7 @@
       ],
       "team": "IND",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 4
     },
     {
@@ -18659,7 +18717,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 4
     },
     {
@@ -18731,7 +18789,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -18815,7 +18873,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     {
@@ -18982,18 +19040,6 @@
         "TE"
       ],
       "team": "MIN",
-      "status": "Active",
-      "injury_status": null,
-      "years_exp": 1
-    },
-    {
-      "player_id": "12498",
-      "full_name": "Mason Taylor",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "team": "NYJ",
       "status": "Active",
       "injury_status": null,
       "years_exp": 1
@@ -19355,7 +19401,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -19679,7 +19725,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -19751,7 +19797,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 12
     },
     {
@@ -19787,7 +19833,7 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -19811,7 +19857,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -19883,7 +19929,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -20003,7 +20049,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -20099,7 +20145,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     {
@@ -20123,7 +20169,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 6
     },
     {
@@ -20183,7 +20229,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "years_exp": 11
     },
     {
@@ -20303,7 +20349,7 @@
       ],
       "team": "LV",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -20447,7 +20493,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -20531,7 +20577,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 2
     },
     {
@@ -20699,7 +20745,7 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 2
     },
     {
@@ -20867,7 +20913,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -21035,7 +21081,7 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 7
     },
     {
@@ -21239,7 +21285,7 @@
       ],
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 3
     },
     {
@@ -21359,7 +21405,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 7
     },
     {
@@ -21659,7 +21705,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "years_exp": 9
     },
     {
@@ -22131,7 +22177,7 @@
       ],
       "roster_id": 1,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 5,
       "starters": [
         "4046",
         "4866",
@@ -22216,7 +22262,7 @@
       ],
       "roster_id": 2,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 3,
       "starters": [
         "3163",
         "6813",
@@ -22298,7 +22344,7 @@
       ],
       "roster_id": 3,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 1,
       "starters": [
         "11560",
         "9221",
@@ -22376,7 +22422,7 @@
       ],
       "roster_id": 4,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 5,
       "starters": [
         "6770",
         "12472",
@@ -22455,7 +22501,7 @@
       ],
       "roster_id": 5,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 6,
       "starters": [
         "11292",
         "12527",
@@ -22537,7 +22583,7 @@
       ],
       "roster_id": 6,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 6,
       "starters": [
         "6804",
         "9753",
@@ -22596,7 +22642,6 @@
         "11566",
         "11576",
         "11604",
-        "11792",
         "11834",
         "12540",
         "13278",
@@ -22609,6 +22654,7 @@
         "4983",
         "5846",
         "5850",
+        "6083",
         "6790",
         "7600",
         "7611",
@@ -22622,7 +22668,7 @@
       ],
       "roster_id": 7,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 1,
       "starters": [
         "9758",
         "8151",
@@ -22632,7 +22678,7 @@
         "11604",
         "8228",
         "7611",
-        "11792",
+        "0",
         "TB"
       ],
       "starters_points": [
@@ -22653,6 +22699,7 @@
         "4983": 0,
         "5846": 0,
         "5850": 0,
+        "6083": 0,
         "6790": 0,
         "7600": 0,
         "7611": 0,
@@ -22665,7 +22712,6 @@
         "11566": 0,
         "11576": 0,
         "11604": 0,
-        "11792": 0,
         "11834": 0,
         "12540": 0,
         "13278": 0,
@@ -22707,7 +22753,7 @@
       ],
       "roster_id": 8,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 3,
       "starters": [
         "0",
         "0",
@@ -22790,7 +22836,7 @@
       ],
       "roster_id": 9,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 2,
       "starters": [
         "8183",
         "8155",
@@ -22851,6 +22897,7 @@
         "11637",
         "12469",
         "12495",
+        "12498",
         "12514",
         "12526",
         "13275",
@@ -22868,12 +22915,11 @@
         "9484",
         "9487",
         "9493",
-        "MIN",
-        "NYJ"
+        "MIN"
       ],
       "roster_id": 10,
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 2,
       "starters": [
         "9228",
         "7588",
@@ -22884,7 +22930,7 @@
         "8134",
         "9487",
         "3451",
-        "NYJ"
+        "0"
       ],
       "starters_points": [
         0,
@@ -22916,14 +22962,14 @@
         "11637": 0,
         "12469": 0,
         "12495": 0,
+        "12498": 0,
         "12514": 0,
         "12526": 0,
         "13275": 0,
         "13305": 0,
         "13337": 0,
         "13413": 0,
-        "MIN": 0,
-        "NYJ": 0
+        "MIN": 0
       }
     },
     {
@@ -23088,6 +23134,66 @@
     }
   ],
   "transactions": [
+    {
+      "status": "complete",
+      "type": "waiver",
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "created": 1797958183695,
+      "settings": {
+        "seq": 0,
+        "waiver_bid": 7
+      },
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "856411120485912576",
+      "transaction_id": "1441144711489273856",
+      "adds": {
+        "6083": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "drops": {
+        "11792": 7
+      },
+      "roster_ids": [
+        7
+      ],
+      "status_updated": 1798013224235,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "waiver",
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "created": 1797812145808,
+      "settings": {
+        "seq": 1,
+        "waiver_bid": 2
+      },
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "857010974824214528",
+      "transaction_id": "1440532184195694592",
+      "adds": {
+        "12498": 10
+      },
+      "consenter_ids": [
+        10
+      ],
+      "drops": {
+        "NYJ": 10
+      },
+      "roster_ids": [
+        10
+      ],
+      "status_updated": 1798013224235,
+      "waiver_budget": []
+    },
     {
       "status": "complete",
       "type": "free_agent",
