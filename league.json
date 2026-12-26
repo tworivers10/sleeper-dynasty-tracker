@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:08:01.502Z",
+  "generated_at": "2026-12-26T06:01:33.155Z",
   "league_id": "1353194300984262656",
   "current_week": 16,
   "nfl_state": {
@@ -1103,13 +1103,13 @@
       },
       "starters": [
         "4892",
-        "3198",
-        "9509",
-        "8137",
-        "2216",
-        "12517",
-        "13285",
         "7594",
+        "3198",
+        "8137",
+        "11625",
+        "12517",
+        "12533",
+        "13285",
         "8259",
         "DEN"
       ],
@@ -6098,7 +6098,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 8,
           "starter": true,
           "taxi": false,
@@ -6346,7 +6346,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 8
         },
         {
@@ -6679,13 +6679,13 @@
       },
       "starters": [
         "4892",
-        "3198",
-        "9509",
-        "8137",
-        "2216",
-        "12517",
-        "13285",
         "7594",
+        "3198",
+        "8137",
+        "11625",
+        "12517",
+        "12533",
+        "13285",
         "8259",
         "DEN"
       ],
@@ -6706,7 +6706,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 2,
-          "starter": false,
+          "starter": true,
           "taxi": false,
           "reserve": false
         },
@@ -6766,7 +6766,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 1,
-          "starter": false,
+          "starter": true,
           "taxi": false,
           "reserve": false
         },
@@ -6871,7 +6871,7 @@
           "status": "Active",
           "injury_status": "Out",
           "years_exp": 12,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -7051,7 +7051,7 @@
           "status": "Active",
           "injury_status": "Out",
           "years_exp": 3,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -7085,6 +7085,18 @@
           "years_exp": 8
         },
         {
+          "player_id": "7594",
+          "full_name": "Chuba Hubbard",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 5
+        },
+        {
           "player_id": "3198",
           "full_name": "Derrick Henry",
           "position": "RB",
@@ -7095,18 +7107,6 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 10
-        },
-        {
-          "player_id": "9509",
-          "full_name": "Bijan Robinson",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": "Out",
-          "years_exp": 3
         },
         {
           "player_id": "8137",
@@ -7121,16 +7121,16 @@
           "years_exp": 4
         },
         {
-          "player_id": "2216",
-          "full_name": "Mike Evans",
+          "player_id": "11625",
+          "full_name": "Adonai Mitchell",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "SF",
+          "team": "NYJ",
           "status": "Active",
-          "injury_status": "Out",
-          "years_exp": 12
+          "injury_status": null,
+          "years_exp": 2
         },
         {
           "player_id": "12517",
@@ -7140,6 +7140,18 @@
             "TE"
           ],
           "team": "CHI",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 1
+        },
+        {
+          "player_id": "12533",
+          "full_name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "WAS",
           "status": "Active",
           "injury_status": null,
           "years_exp": 1
@@ -7155,18 +7167,6 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 0
-        },
-        {
-          "player_id": "7594",
-          "full_name": "Chuba Hubbard",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "CAR",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 5
         },
         {
           "player_id": "8259",
@@ -7195,18 +7195,6 @@
       ],
       "bench_details": [
         {
-          "player_id": "11625",
-          "full_name": "Adonai Mitchell",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 2
-        },
-        {
           "player_id": "1166",
           "full_name": "Kirk Cousins",
           "position": "QB",
@@ -7219,18 +7207,6 @@
           "years_exp": 14
         },
         {
-          "player_id": "12533",
-          "full_name": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 1
-        },
-        {
           "player_id": "13324",
           "full_name": "Matt Hibner",
           "position": "TE",
@@ -7241,6 +7217,18 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 0
+        },
+        {
+          "player_id": "2216",
+          "full_name": "Mike Evans",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "SF",
+          "status": "Active",
+          "injury_status": "Out",
+          "years_exp": 12
         },
         {
           "player_id": "4144",
@@ -7313,6 +7301,18 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 4
+        },
+        {
+          "player_id": "9509",
+          "full_name": "Bijan Robinson",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": "Out",
+          "years_exp": 3
         }
       ],
       "taxi_details": [
@@ -7507,7 +7507,7 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1,
           "starter": true,
           "taxi": false,
@@ -7849,7 +7849,7 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1
         },
         {
@@ -8196,7 +8196,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 3,
           "starter": true,
           "taxi": false,
@@ -8633,7 +8633,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 3
         },
         {
@@ -10981,7 +10981,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 8
     },
     "4984": {
@@ -12697,7 +12697,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 3
     },
     "10444": {
@@ -13585,7 +13585,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 1
     },
     "12491": {
@@ -16468,7 +16468,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 1
     },
     {
@@ -17440,7 +17440,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 1
     },
     {
@@ -17646,6 +17646,18 @@
       "status": "Active",
       "injury_status": "Out",
       "years_exp": 6
+    },
+    {
+      "player_id": "8220",
+      "full_name": "Sincere McCormick",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "SEA",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 4
     },
     {
       "player_id": "11729",
@@ -19792,7 +19804,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -21740,7 +21752,7 @@
       "years_exp": 9
     }
   ],
-  "waiver_wire_count": 541,
+  "waiver_wire_count": 542,
   "traded_picks": [
     {
       "round": 1,
@@ -21962,7 +21974,7 @@
   ],
   "current_matchups": [
     {
-      "points": 22,
+      "points": 32,
       "players": [
         "11579",
         "11588",
@@ -22015,13 +22027,13 @@
         0,
         0,
         0,
-        0,
+        10,
         0
       ],
       "players_points": {
         "1479": 0,
-        "2747": 0,
-        "3271": 0,
+        "2747": 10,
+        "3271": 4.4,
         "4046": 0,
         "4866": 0,
         "5849": 0,
@@ -22134,7 +22146,7 @@
       }
     },
     {
-      "points": 31.3,
+      "points": 50.7,
       "players": [
         "10229",
         "11560",
@@ -22176,14 +22188,14 @@
       ],
       "starters_points": [
         7.4,
-        12.3,
+        13.6,
+        15.5,
         0,
         0,
         0,
         0,
-        0,
-        7.6,
-        4,
+        8.2,
+        6,
         0
       ],
       "players_points": {
@@ -22191,24 +22203,24 @@
         "6786": 0,
         "6801": 0,
         "6803": 0,
-        "7042": 4,
+        "7042": 6,
         "7523": 0,
         "7694": 0,
-        "8138": 12.3,
+        "8138": 13.6,
         "8146": 0,
         "8148": 0,
-        "8150": 0,
+        "8150": 10.6,
         "9221": 0,
         "10229": 0,
         "11560": 7.4,
         "11584": 0,
-        "11586": 0,
+        "11586": 15.5,
         "12506": 0,
-        "13345": 7.6,
+        "13345": 8.2,
         "13346": 0,
         "13347": 0,
         "CLE": 0,
-        "LAR": 0
+        "LAR": 2
       }
     },
     {
@@ -22292,7 +22304,7 @@
       }
     },
     {
-      "points": 28.1,
+      "points": 31.1,
       "players": [
         "10213",
         "10218",
@@ -22338,7 +22350,7 @@
         0,
         0,
         0,
-        24.1,
+        27.1,
         0,
         0,
         0,
@@ -22362,7 +22374,7 @@
         "11618": 0,
         "12481": 0,
         "12483": 0,
-        "12492": 24.1,
+        "12492": 27.1,
         "12527": 0,
         "13274": 0,
         "13279": 0,
@@ -22372,7 +22384,7 @@
       }
     },
     {
-      "points": 24.4,
+      "points": 55.6,
       "players": [
         "10219",
         "10232",
@@ -22417,20 +22429,20 @@
       ],
       "starters_points": [
         15.2,
-        0,
-        9.2,
-        0,
-        0,
+        13.9,
+        13.2,
         0,
         0,
         0,
+        0,
+        13.3,
         0,
         0
       ],
       "players_points": {
         "3321": 0,
-        "4039": 0,
-        "4943": 0,
+        "4039": 2.2,
+        "4943": 11.22,
         "5001": 0,
         "6804": 15.2,
         "7567": 0,
@@ -22438,15 +22450,15 @@
         "9753": 0,
         "10219": 0,
         "10232": 0,
-        "11435": 0,
+        "11435": 13.9,
         "11635": 0,
         "11783": 0,
         "11786": 0,
-        "12489": 9.2,
+        "12489": 13.2,
         "12504": 0,
         "12522": 0,
         "12547": 0,
-        "12718": 0,
+        "12718": 13.3,
         "13288": 0,
         "13296": 0,
         "13298": 0,
@@ -22456,7 +22468,7 @@
       }
     },
     {
-      "points": 51.92,
+      "points": 65.72,
       "players": [
         "11566",
         "11576",
@@ -22504,7 +22516,7 @@
         14.06,
         22,
         5.6,
-        0.2,
+        14,
         10.06,
         0,
         0,
@@ -22515,7 +22527,7 @@
       "players_points": {
         "2133": 0,
         "4454": 0,
-        "4983": 0.2,
+        "4983": 14,
         "5846": 0,
         "5850": 5.6,
         "6083": 0,
@@ -22542,7 +22554,7 @@
       }
     },
     {
-      "points": 17.2,
+      "points": 14.2,
       "players": [
         "11625",
         "1166",
@@ -22575,13 +22587,13 @@
       "matchup_id": 3,
       "starters": [
         "4892",
-        "3198",
-        "9509",
-        "8137",
-        "2216",
-        "12517",
-        "13285",
         "7594",
+        "3198",
+        "8137",
+        "11625",
+        "12517",
+        "12533",
+        "13285",
         "8259",
         "DEN"
       ],
@@ -22595,10 +22607,10 @@
         0,
         0,
         0,
-        12
+        9
       ],
       "players_points": {
-        "421": 0,
+        "421": 3.64,
         "1166": 0,
         "2216": 0,
         "3198": 0,
@@ -22610,23 +22622,23 @@
         "8137": 0,
         "8205": 0,
         "8259": 0,
-        "8676": 0,
+        "8676": 4,
         "9509": 0,
         "11625": 0,
         "12484": 0,
         "12517": 5.2,
         "12533": 0,
         "12670": 0,
-        "13270": 0,
+        "13270": 1.3,
         "13285": 0,
         "13324": 0,
         "13414": 0,
         "13417": 0,
-        "DEN": 12
+        "DEN": 9
       }
     },
     {
-      "points": 14.3,
+      "points": 41.5,
       "players": [
         "11631",
         "11638",
@@ -22675,7 +22687,7 @@
         4.3,
         0,
         0,
-        0,
+        27.2,
         0,
         0,
         10
@@ -22691,7 +22703,7 @@
         "8144": 0,
         "8155": 0,
         "8183": 0,
-        "9488": 0,
+        "9488": 27.2,
         "9502": 0,
         "11631": 0,
         "11638": 0,
@@ -22708,7 +22720,7 @@
       }
     },
     {
-      "points": 28.9,
+      "points": 45.4,
       "players": [
         "10236",
         "11565",
@@ -22757,8 +22769,8 @@
         0,
         0,
         0,
-        16.3,
-        8.6,
+        18.1,
+        23.3,
         0,
         4,
         0
@@ -22768,14 +22780,14 @@
         "4881": 0,
         "6794": 0,
         "7588": 0,
-        "8134": 8.6,
+        "8134": 23.3,
         "9226": 0,
         "9228": 0,
         "9229": 0,
         "9484": 0,
         "9487": 0,
         "9493": 0,
-        "10236": 16.3,
+        "10236": 18.1,
         "11565": 0,
         "11583": 0,
         "11637": 2.2,
@@ -22792,7 +22804,7 @@
       }
     },
     {
-      "points": 18.92,
+      "points": 40.34,
       "players": [
         "11533",
         "11563",
@@ -22834,7 +22846,7 @@
         "SEA"
       ],
       "starters_points": [
-        13.72,
+        26.14,
         0,
         0,
         0,
@@ -22843,13 +22855,13 @@
         0,
         0,
         0,
-        0
+        9
       ],
       "players_points": {
         "1466": 0,
         "2449": 0,
         "4034": 0,
-        "4984": 13.72,
+        "4984": 26.14,
         "5844": 0,
         "5872": 0,
         "6806": 0,
@@ -22861,14 +22873,14 @@
         "9500": 0,
         "9997": 0,
         "11533": 0,
-        "11563": 16.52,
+        "11563": 18.44,
         "11628": 18.6,
         "12519": 5.2,
         "12542": 0,
         "12787": 0,
         "13301": 0,
         "13380": 0,
-        "SEA": 0
+        "SEA": 9
       }
     },
     {
