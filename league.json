@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:17:20.339Z",
+  "generated_at": "2026-12-27T21:27:45.300Z",
   "league_id": "1353194300984262656",
   "current_week": 16,
   "nfl_state": {
@@ -74,7 +74,6 @@
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
-    "last_message_id": "1442331797307281408",
     "shard": 43,
     "scoring_settings": {
       "sack": 1,
@@ -206,6 +205,7 @@
       "pts_allow_7_13": 3,
       "st_ff": 1
     },
+    "last_message_id": "1442331797307281408",
     "draft_id": "1353194300996878336",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -217,11 +217,6 @@
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1228871901330296832",
-    "bracket_id": 1438811909611606000,
-    "bracket_overrides_id": 1438785692296568800,
-    "group_id": null,
-    "loser_bracket_id": 1438811909653549000,
-    "loser_bracket_overrides_id": 1438785692342685700,
     "roster_positions": [
       "QB",
       "RB",
@@ -244,6 +239,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438811909611606000,
+    "bracket_overrides_id": 1438785692296568800,
+    "group_id": null,
+    "loser_bracket_id": 1438811909653549000,
+    "loser_bracket_overrides_id": 1438785692342685700,
     "total_rosters": 12
   },
   "users": [
@@ -1106,10 +1106,10 @@
         "7594",
         "3198",
         "8137",
-        "11625",
+        "13285",
         "12517",
         "12533",
-        "13285",
+        "11625",
         "8259",
         "DEN"
       ],
@@ -1329,7 +1329,7 @@
         "12519",
         "5844",
         "1466",
-        "5872",
+        "9500",
         "11533",
         "SEA"
       ],
@@ -2307,7 +2307,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 2,
           "starter": true,
           "taxi": false,
@@ -2756,7 +2756,7 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 2
         },
         {
@@ -3167,7 +3167,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -3317,7 +3317,7 @@
           ],
           "team": "NYJ",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 4,
           "starter": false,
           "taxi": false,
@@ -3603,7 +3603,7 @@
           ],
           "team": "NYJ",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 4
         },
         {
@@ -3653,7 +3653,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 0
         },
         {
@@ -4497,7 +4497,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3,
           "starter": true,
           "taxi": false,
@@ -4677,7 +4677,7 @@
           ],
           "team": "KC",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "years_exp": 9,
           "starter": false,
           "taxi": false,
@@ -4799,7 +4799,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3
         },
         {
@@ -4993,7 +4993,7 @@
           ],
           "team": "KC",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "years_exp": 9
         },
         {
@@ -6008,7 +6008,7 @@
           ],
           "team": "BAL",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -6188,7 +6188,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5,
           "starter": true,
           "taxi": false,
@@ -6394,7 +6394,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5
         },
         {
@@ -6566,7 +6566,7 @@
           ],
           "team": "BAL",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "years_exp": 0
         },
         {
@@ -6682,10 +6682,10 @@
         "7594",
         "3198",
         "8137",
-        "11625",
+        "13285",
         "12517",
         "12533",
-        "13285",
+        "11625",
         "8259",
         "DEN"
       ],
@@ -7121,16 +7121,16 @@
           "years_exp": 4
         },
         {
-          "player_id": "11625",
-          "full_name": "Adonai Mitchell",
+          "player_id": "13285",
+          "full_name": "Malachi Fields",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "NYJ",
+          "team": "NYG",
           "status": "Active",
           "injury_status": null,
-          "years_exp": 2
+          "years_exp": 0
         },
         {
           "player_id": "12517",
@@ -7157,16 +7157,16 @@
           "years_exp": 1
         },
         {
-          "player_id": "13285",
-          "full_name": "Malachi Fields",
+          "player_id": "11625",
+          "full_name": "Adonai Mitchell",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "NYG",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null,
-          "years_exp": 0
+          "years_exp": 2
         },
         {
           "player_id": "8259",
@@ -8935,7 +8935,7 @@
         "12519",
         "5844",
         "1466",
-        "5872",
+        "9500",
         "11533",
         "SEA"
       ],
@@ -9150,7 +9150,7 @@
           "status": "Active",
           "injury_status": "Out",
           "years_exp": 7,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -9255,7 +9255,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 3,
-          "starter": false,
+          "starter": true,
           "taxi": false,
           "reserve": false
         },
@@ -9376,16 +9376,16 @@
           "years_exp": 13
         },
         {
-          "player_id": "5872",
-          "full_name": "Deebo Samuel Sr.",
+          "player_id": "9500",
+          "full_name": "Josh Downs",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "SF",
+          "team": "KC",
           "status": "Active",
-          "injury_status": "Out",
-          "years_exp": 7
+          "injury_status": null,
+          "years_exp": 3
         },
         {
           "player_id": "11533",
@@ -9474,6 +9474,18 @@
           "years_exp": 11
         },
         {
+          "player_id": "5872",
+          "full_name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "SF",
+          "status": "Active",
+          "injury_status": "Out",
+          "years_exp": 7
+        },
+        {
           "player_id": "6806",
           "full_name": "J.K. Dobbins",
           "position": "RB",
@@ -9520,18 +9532,6 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 4
-        },
-        {
-          "player_id": "9500",
-          "full_name": "Josh Downs",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 3
         }
       ],
       "taxi_details": [
@@ -10333,7 +10333,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 13
     },
     "1466": {
@@ -10465,7 +10465,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "years_exp": 11
     },
     "2747": {
@@ -10657,7 +10657,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 9
     },
     "4034": {
@@ -10849,7 +10849,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 9
     },
     "4381": {
@@ -11773,7 +11773,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 5
     },
     "7670": {
@@ -12037,7 +12037,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 4
     },
     "8147": {
@@ -12769,7 +12769,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 3
     },
     "11435": {
@@ -13297,7 +13297,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 2
     },
     "11647": {
@@ -13309,7 +13309,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 2
     },
     "11655": {
@@ -13717,7 +13717,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 1
     },
     "12504": {
@@ -14042,7 +14042,7 @@
       ],
       "team": "LV",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 1
     },
     "12542": {
@@ -14474,7 +14474,7 @@
       ],
       "team": "BAL",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     "13305": {
@@ -14630,7 +14630,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 0
     },
     "13347": {
@@ -14798,7 +14798,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     "13424": {
@@ -15856,7 +15856,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 1
     },
     {
@@ -15988,7 +15988,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 9
     },
     {
@@ -16060,7 +16060,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 7
     },
     {
@@ -16084,7 +16084,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -16096,7 +16096,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 13
     },
     {
@@ -16108,7 +16108,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -16132,7 +16132,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -16156,7 +16156,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 7
     },
     {
@@ -16252,7 +16252,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -16324,7 +16324,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 1
     },
     {
@@ -16600,7 +16600,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -16804,7 +16804,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 3
     },
     {
@@ -16984,7 +16984,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -17020,7 +17020,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 3
     },
     {
@@ -17056,7 +17056,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -17416,7 +17416,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 2
     },
     {
@@ -17824,7 +17824,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 10
     },
     {
@@ -18184,7 +18184,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "years_exp": 11
     },
     {
@@ -18208,7 +18208,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 9
     },
     {
@@ -18556,7 +18556,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 4
     },
     {
@@ -18568,7 +18568,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 4
     },
     {
@@ -18796,7 +18796,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -19732,7 +19732,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -20188,7 +20188,7 @@
       ],
       "team": "LV",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 1
     },
     {
@@ -20332,7 +20332,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 1
     },
     {
@@ -20752,7 +20752,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -21520,7 +21520,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 9
     },
     {
@@ -21962,7 +21962,7 @@
   ],
   "current_matchups": [
     {
-      "points": 46,
+      "points": 83.8,
       "players": [
         "11579",
         "11588",
@@ -22012,11 +22012,11 @@
         8.3,
         0,
         14,
-        0,
-        0,
-        0,
+        4.2,
+        4.1,
+        15.5,
         10,
-        0
+        14
       ],
       "players_points": {
         "1479": 0,
@@ -22026,13 +22026,13 @@
         "4866": 0,
         "5849": 0,
         "5859": 0,
-        "7021": 0,
+        "7021": 4.1,
         "7564": 14,
-        "8130": 0,
-        "8132": 0,
+        "8130": 4.2,
+        "8132": 15.5,
         "9225": 13.7,
-        "9501": 0,
-        "11579": 0,
+        "9501": 1.3,
+        "11579": 23.7,
         "11588": 0,
         "11610": 0,
         "11624": 0,
@@ -22044,11 +22044,11 @@
         "13411": 0,
         "13421": 0,
         "13533": 0,
-        "NO": 0
+        "NO": 14
       }
     },
     {
-      "points": 50.2,
+      "points": 75,
       "players": [
         "11632",
         "11646",
@@ -22099,15 +22099,15 @@
         0,
         0,
         21.3,
-        0,
+        14.8,
         7.4,
-        0,
+        10,
         8
       ],
       "players_points": {
         "2306": 0,
         "3163": 0,
-        "5119": 0,
+        "5119": 10,
         "5927": 0,
         "6813": 13.5,
         "6904": 0,
@@ -22115,26 +22115,26 @@
         "7547": 0,
         "8131": 0,
         "9224": 0,
-        "9511": 0,
+        "9511": 0.7,
         "11632": 0,
-        "11646": 0,
+        "11646": 14.8,
         "11655": 0,
         "12474": 9.9,
         "12502": 0,
         "12518": 21.3,
         "12529": 0,
         "12536": 0,
-        "13297": 0,
+        "13297": 4.5,
         "13307": 0,
         "13329": 0,
-        "13338": 0,
+        "13338": 2.6,
         "13424": 4.1,
-        "13670": 0,
+        "13670": 9,
         "GB": 8
       }
     },
     {
-      "points": 58,
+      "points": 87.9,
       "players": [
         "10229",
         "11560",
@@ -22180,11 +22180,11 @@
         15.5,
         0,
         7.3,
-        0,
+        10.9,
         0,
         8.2,
         6,
-        0
+        19
       ],
       "players_points": {
         "5022": 6.9,
@@ -22193,9 +22193,9 @@
         "6803": 0,
         "7042": 6,
         "7523": 0,
-        "7694": 0,
+        "7694": -0.1,
         "8138": 13.6,
-        "8146": 0,
+        "8146": 25.6,
         "8148": 0,
         "8150": 10.6,
         "9221": 0,
@@ -22203,16 +22203,16 @@
         "11560": 7.4,
         "11584": 0,
         "11586": 15.5,
-        "12506": 0,
+        "12506": 10.9,
         "13345": 8.2,
-        "13346": 0,
+        "13346": 18.9,
         "13347": 0,
-        "CLE": 0,
+        "CLE": 19,
         "LAR": 2
       }
     },
     {
-      "points": 47.88,
+      "points": 90.08,
       "players": [
         "10859",
         "11581",
@@ -22255,19 +22255,19 @@
       ],
       "starters_points": [
         21.48,
-        0,
+        1.4,
         3.5,
-        0,
+        16.2,
         0,
         0,
         9.9,
-        0,
+        14.6,
         13,
-        0
+        10
       ],
       "players_points": {
-        "4035": 0,
-        "4037": 0,
+        "4035": 10.3,
+        "4037": 8.8,
         "4147": 31.6,
         "4663": 3.5,
         "5947": 0,
@@ -22275,24 +22275,24 @@
         "6770": 21.48,
         "7526": 9.9,
         "7839": 13,
-        "8111": 0,
+        "8111": 4.6,
         "8135": 0,
         "8210": 4.6,
         "9508": 0,
         "10859": 0,
         "11581": 0,
-        "12472": 0,
+        "12472": 1.4,
         "12509": 0,
-        "12524": 0,
-        "13272": 0,
-        "13276": 0,
-        "13281": 0,
+        "12524": 14.68,
+        "13272": 0.04,
+        "13276": 16.2,
+        "13281": 14.6,
         "13286": 0,
-        "SF": 0
+        "SF": 10
       }
     },
     {
-      "points": 47.6,
+      "points": 55.36,
       "players": [
         "10213",
         "10218",
@@ -22334,8 +22334,8 @@
         "PHI"
       ],
       "starters_points": [
-        0,
-        0,
+        1.96,
+        5.8,
         0,
         0,
         27.1,
@@ -22357,22 +22357,22 @@
         "10213": 0,
         "10218": 3.5,
         "10222": 0,
-        "11292": 0,
+        "11292": 1.96,
         "11564": 0,
         "11618": 0,
         "12481": 0,
         "12483": 0,
         "12492": 27.1,
-        "12527": 0,
-        "13274": 0,
+        "12527": 5.8,
+        "13274": 8.3,
         "13279": 0,
-        "13320": 0,
-        "LAC": 0,
+        "13320": 7.9,
+        "LAC": 11,
         "PHI": 4
       }
     },
     {
-      "points": 55.6,
+      "points": 97.3,
       "players": [
         "10219",
         "10232",
@@ -22419,10 +22419,10 @@
         15.2,
         13.9,
         13.2,
+        10.2,
+        26,
         0,
-        0,
-        0,
-        0,
+        5.5,
         13.3,
         0,
         0
@@ -22439,24 +22439,24 @@
         "10219": 0,
         "10232": 0,
         "11435": 13.9,
-        "11635": 0,
+        "11635": 10.2,
         "11783": 0,
         "11786": 0,
         "12489": 13.2,
         "12504": 0,
-        "12522": 0,
+        "12522": 0.16,
         "12547": 0,
         "12718": 13.3,
         "13288": 0,
-        "13296": 0,
-        "13298": 0,
-        "13317": 0,
+        "13296": 26,
+        "13298": 5.5,
+        "13317": 10.1,
         "13349": 0,
         "DET": 0
       }
     },
     {
-      "points": 65.72,
+      "points": 88.62,
       "players": [
         "11566",
         "11576",
@@ -22506,43 +22506,43 @@
         5.6,
         14,
         10.06,
+        3.5,
         0,
-        0,
-        0,
-        0,
-        0
+        8.4,
+        -1,
+        12
       ],
       "players_points": {
         "2133": 0,
         "4454": 0,
         "4983": 14,
-        "5846": 0,
+        "5846": 8.7,
         "5850": 5.6,
-        "6083": 0,
+        "6083": -1,
         "6790": 22,
         "7600": 0,
-        "7611": 0,
+        "7611": 8.4,
         "8151": 0,
         "8167": 10.06,
-        "8228": 0,
+        "8228": 4.1,
         "9482": 0,
         "9756": 7.2,
         "9758": 14.06,
         "11566": 13.42,
-        "11576": 0,
-        "11604": 0,
-        "11834": 0,
+        "11576": 20,
+        "11604": 3.5,
+        "11834": 3.6,
         "12540": 0,
         "13278": 0,
         "13302": 0,
-        "13311": 0,
+        "13311": 10.6,
         "13353": 0,
         "13394": 0,
-        "TB": 0
+        "TB": 12
       }
     },
     {
-      "points": 35.4,
+      "points": 77.08,
       "players": [
         "11625",
         "1166",
@@ -22578,55 +22578,55 @@
         "7594",
         "3198",
         "8137",
-        "11625",
+        "13285",
         "12517",
         "12533",
-        "13285",
+        "11625",
         "8259",
         "DEN"
       ],
       "starters_points": [
-        0,
-        0,
-        0,
+        14.08,
+        17.7,
+        0.9,
         0,
         0,
         5.2,
         21.2,
         0,
-        0,
+        9,
         9
       ],
       "players_points": {
         "421": 3.64,
         "1166": 13.34,
         "2216": 0,
-        "3198": 0,
+        "3198": 0.9,
         "4144": 8.5,
-        "4892": 0,
+        "4892": 14.08,
         "5045": 1.8,
         "5892": 0,
-        "7594": 0,
+        "7594": 17.7,
         "8137": 0,
         "8205": 0,
-        "8259": 0,
+        "8259": 9,
         "8676": 4,
         "9509": 0,
         "11625": 0,
         "12484": 0,
         "12517": 5.2,
         "12533": 21.2,
-        "12670": 0,
+        "12670": 1.5,
         "13270": 1.3,
         "13285": 0,
-        "13324": 0,
+        "13324": 5.8,
         "13414": 0,
         "13417": 0,
         "DEN": 9
       }
     },
     {
-      "points": 47.5,
+      "points": 77.7,
       "players": [
         "11631",
         "11638",
@@ -22669,46 +22669,46 @@
         "HOU"
       ],
       "starters_points": [
-        0,
-        0,
+        0.2,
+        8,
         0,
         4.3,
-        0,
-        0,
+        16.9,
+        3.7,
         27.2,
-        0,
+        1.4,
         6,
         10
       ],
       "players_points": {
-        "1945": 0,
-        "3214": 0,
-        "6783": 0,
-        "6797": 0,
+        "1945": -1,
+        "3214": 3.7,
+        "6783": 2.2,
+        "6797": 19.92,
         "7569": 4.3,
         "8110": 0,
         "8112": 0,
-        "8144": 0,
-        "8155": 0,
-        "8183": 0,
+        "8144": 16.9,
+        "8155": 8,
+        "8183": 0.2,
         "9488": 27.2,
         "9502": 0,
         "11631": 0,
         "11638": 0,
         "11792": 6,
         "12490": 0,
-        "12499": 0,
-        "12512": 0,
+        "12499": 1.4,
+        "12512": 5,
         "12530": 0,
-        "13269": 0,
-        "13330": 0,
-        "13405": 0,
+        "13269": 2.24,
+        "13330": 7,
+        "13405": 8.5,
         "HOU": 10,
-        "PIT": 0
+        "PIT": 13
       }
     },
     {
-      "points": 64.3,
+      "points": 115.08,
       "players": [
         "10236",
         "11565",
@@ -22752,11 +22752,11 @@
         "MIN"
       ],
       "starters_points": [
+        13.28,
         0,
-        0,
-        0,
+        15.8,
         11.9,
-        0,
+        21.7,
         18.1,
         23.3,
         0,
@@ -22770,29 +22770,29 @@
         "7588": 0,
         "8134": 23.3,
         "9226": 0,
-        "9228": 0,
+        "9228": 13.28,
         "9229": 16.42,
         "9484": 0,
         "9487": 0,
         "9493": 0,
         "10236": 18.1,
         "11565": 0,
-        "11583": 0,
+        "11583": 2.5,
         "11637": 2.2,
-        "12469": 0,
-        "12495": 0,
-        "12498": 0,
-        "12514": 0,
-        "12526": 0,
+        "12469": 8.6,
+        "12495": 15.8,
+        "12498": 3.5,
+        "12514": 22.9,
+        "12526": 21.7,
         "13275": 0,
-        "13305": 0,
+        "13305": 2.6,
         "13337": 0,
         "13413": 0,
         "MIN": 7
       }
     },
     {
-      "points": 49.74,
+      "points": 65.44,
       "players": [
         "11533",
         "11563",
@@ -22829,15 +22829,15 @@
         "12519",
         "5844",
         "1466",
-        "5872",
+        "9500",
         "11533",
         "SEA"
       ],
       "starters_points": [
         26.14,
         0,
-        0,
-        0,
+        6.7,
+        9,
         5.2,
         9.4,
         0,
@@ -22853,26 +22853,26 @@
         "5844": 9.4,
         "5872": 0,
         "6806": 0,
-        "7002": 0,
-        "7543": 0,
+        "7002": 11.2,
+        "7543": 6.7,
         "8142": 0,
-        "8154": 0,
+        "8154": 5.2,
         "8408": 8.5,
         "9500": 0,
-        "9997": 0,
+        "9997": 9,
         "11533": 0,
         "11563": 18.44,
         "11628": 18.6,
         "12519": 5.2,
-        "12542": 0,
-        "12787": 0,
+        "12542": 1.3,
+        "12787": 0.5,
         "13301": 21.3,
         "13380": 0,
         "SEA": 9
       }
     },
     {
-      "points": 38.1,
+      "points": 92.8,
       "players": [
         "11539",
         "11559",
@@ -22915,13 +22915,13 @@
       ],
       "starters_points": [
         0,
-        0,
-        0,
+        10.8,
+        21.9,
         9.6,
         16.5,
         0,
-        0,
-        0,
+        15.4,
+        6.6,
         0,
         12
       ],
@@ -22929,24 +22929,24 @@
         "3294": 0,
         "4217": 0,
         "4972": 0,
-        "5995": 0,
-        "7553": 0,
-        "8121": 0,
-        "9506": 0,
-        "9754": 0,
+        "5995": 16.3,
+        "7553": 6.6,
+        "8121": 1.7,
+        "9506": 21.9,
+        "9754": 15.4,
         "11539": 0,
         "11559": 0,
         "11620": 9.6,
         "11627": 5.7,
         "12497": 0,
         "12501": 16.5,
-        "12507": 0,
+        "12507": 10.8,
         "12508": 0,
-        "13268": 0,
+        "13268": 8.6,
         "13282": 3.2,
-        "13287": 0,
-        "13289": 0,
-        "13293": 0,
+        "13287": 13.8,
+        "13289": 6.78,
+        "13293": 12.8,
         "13294": 7.4,
         "CIN": 12
       }
@@ -23277,12 +23277,12 @@
       "adds": {
         "6083": 7
       },
-      "drops": {
-        "11792": 7
-      },
       "consenter_ids": [
         7
       ],
+      "drops": {
+        "11792": 7
+      },
       "roster_ids": [
         7
       ],
@@ -23307,12 +23307,12 @@
       "adds": {
         "12498": 10
       },
-      "drops": {
-        "NYJ": 10
-      },
       "consenter_ids": [
         10
       ],
+      "drops": {
+        "NYJ": 10
+      },
       "roster_ids": [
         10
       ],
@@ -23332,12 +23332,12 @@
       "adds": {
         "NE": 1
       },
-      "drops": {
-        "WAS": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "WAS": 1
+      },
       "roster_ids": [
         1
       ],
@@ -23357,12 +23357,12 @@
       "adds": {
         "13545": 9
       },
-      "drops": {
-        "2359": 9
-      },
       "consenter_ids": [
         9
       ],
+      "drops": {
+        "2359": 9
+      },
       "roster_ids": [
         9
       ],
@@ -23382,12 +23382,12 @@
       "adds": {
         "12502": 2
       },
-      "drops": {
-        "5012": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "5012": 2
+      },
       "roster_ids": [
         2
       ],
@@ -23407,12 +23407,12 @@
       "adds": {
         "WAS": 1
       },
-      "drops": {
-        "CLE": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "CLE": 1
+      },
       "roster_ids": [
         1
       ],
@@ -23432,12 +23432,12 @@
       "adds": {
         "7694": 3
       },
-      "drops": {
-        "BUF": 3
-      },
       "consenter_ids": [
         3
       ],
+      "drops": {
+        "BUF": 3
+      },
       "roster_ids": [
         3
       ],
@@ -23457,12 +23457,12 @@
       "adds": {
         "7839": 4
       },
-      "drops": {
-        "13833": 4
-      },
       "consenter_ids": [
         4
       ],
+      "drops": {
+        "13833": 4
+      },
       "roster_ids": [
         4
       ],
@@ -23480,12 +23480,12 @@
       "creator": "832502005837729792",
       "transaction_id": "1439464535349035008",
       "adds": null,
-      "drops": {
-        "13322": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "13322": 1
+      },
       "roster_ids": [
         1
       ],
@@ -23505,12 +23505,12 @@
       "adds": {
         "12787": 11
       },
-      "drops": {
-        "6083": 11
-      },
       "consenter_ids": [
         11
       ],
+      "drops": {
+        "6083": 11
+      },
       "roster_ids": [
         11
       ],
@@ -23530,12 +23530,12 @@
       "adds": {
         "4144": 8
       },
-      "drops": {
-        "7049": 8
-      },
       "consenter_ids": [
         8
       ],
+      "drops": {
+        "7049": 8
+      },
       "roster_ids": [
         8
       ],
@@ -23555,12 +23555,12 @@
       "adds": {
         "NYJ": 10
       },
-      "drops": {
-        "12498": 10
-      },
       "consenter_ids": [
         10
       ],
+      "drops": {
+        "12498": 10
+      },
       "roster_ids": [
         10
       ],
@@ -25081,12 +25081,12 @@
       "creator": "734296893009592320",
       "transaction_id": "1428531449497124864",
       "adds": null,
-      "consenter_ids": [
-        6
-      ],
       "drops": {
         "12718": 6
       },
+      "consenter_ids": [
+        6
+      ],
       "roster_ids": [
         6
       ],
@@ -25111,12 +25111,12 @@
       "adds": {
         "11199": 6
       },
-      "consenter_ids": [
-        6
-      ],
       "drops": {
         "13297": 6
       },
+      "consenter_ids": [
+        6
+      ],
       "roster_ids": [
         6
       ],
@@ -25141,12 +25141,12 @@
       "adds": {
         "CHI": 11
       },
-      "consenter_ids": [
-        11
-      ],
       "drops": {
         "NO": 11
       },
+      "consenter_ids": [
+        11
+      ],
       "roster_ids": [
         11
       ],
@@ -25171,12 +25171,12 @@
       "adds": {
         "6819": 8
       },
-      "consenter_ids": [
-        8
-      ],
       "drops": {
         "CIN": 8
       },
+      "consenter_ids": [
+        8
+      ],
       "roster_ids": [
         8
       ],
@@ -25201,12 +25201,12 @@
       "adds": {
         "3155": 7
       },
-      "consenter_ids": [
-        7
-      ],
       "drops": {
         "9501": 7
       },
+      "consenter_ids": [
+        7
+      ],
       "roster_ids": [
         7
       ],
@@ -25224,12 +25224,12 @@
       "creator": "856393588634943488",
       "transaction_id": "1428233442813841408",
       "adds": null,
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "8172": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -25249,12 +25249,12 @@
       "adds": {
         "LAC": 5
       },
-      "consenter_ids": [
-        5
-      ],
       "drops": {
         "650": 5
       },
+      "consenter_ids": [
+        5
+      ],
       "roster_ids": [
         5
       ],
@@ -25274,10 +25274,10 @@
       "adds": {
         "7922": 5
       },
+      "drops": null,
       "consenter_ids": [
         5
       ],
-      "drops": null,
       "roster_ids": [
         5
       ],
@@ -25297,12 +25297,12 @@
       "adds": {
         "CIN": 8
       },
-      "consenter_ids": [
-        8
-      ],
       "drops": {
         "11557": 8
       },
+      "consenter_ids": [
+        8
+      ],
       "roster_ids": [
         8
       ],
@@ -25332,14 +25332,14 @@
         "9753": 6,
         "10229": 3
       },
-      "consenter_ids": [
-        3,
-        6
-      ],
       "drops": {
         "9753": 3,
         "10229": 6
       },
+      "consenter_ids": [
+        3,
+        6
+      ],
       "roster_ids": [
         3,
         6
@@ -25358,12 +25358,12 @@
       "creator": "857028021230608384",
       "transaction_id": "1427760885706813440",
       "adds": null,
-      "consenter_ids": [
-        11
-      ],
       "drops": {
         "12493": 11
       },
+      "consenter_ids": [
+        11
+      ],
       "roster_ids": [
         11
       ],
@@ -25381,12 +25381,12 @@
       "creator": "857010974824214528",
       "transaction_id": "1427739484270628864",
       "adds": null,
-      "consenter_ids": [
-        10
-      ],
       "drops": {
         "3678": 10
       },
+      "consenter_ids": [
+        10
+      ],
       "roster_ids": [
         10
       ],
@@ -25406,12 +25406,12 @@
       "adds": {
         "4017": 2
       },
-      "consenter_ids": [
-        2
-      ],
       "drops": {
         "8161": 2
       },
+      "consenter_ids": [
+        2
+      ],
       "roster_ids": [
         2
       ],
@@ -25436,10 +25436,10 @@
       "adds": {
         "NYG": 5
       },
+      "drops": null,
       "consenter_ids": [
         5
       ],
-      "drops": null,
       "roster_ids": [
         5
       ],
@@ -25459,12 +25459,12 @@
       "adds": {
         "IND": 12
       },
-      "consenter_ids": [
-        12
-      ],
       "drops": {
         "TB": 12
       },
+      "consenter_ids": [
+        12
+      ],
       "roster_ids": [
         12
       ],
@@ -25484,12 +25484,12 @@
       "adds": {
         "NO": 11
       },
-      "consenter_ids": [
-        11
-      ],
       "drops": {
         "CHI": 11
       },
+      "consenter_ids": [
+        11
+      ],
       "roster_ids": [
         11
       ],
@@ -25509,12 +25509,12 @@
       "adds": {
         "SF": 4
       },
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "DAL": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -25534,12 +25534,12 @@
       "adds": {
         "13833": 4
       },
-      "consenter_ids": [
-        4
-      ],
       "drops": {
         "12711": 4
       },
+      "consenter_ids": [
+        4
+      ],
       "roster_ids": [
         4
       ],
@@ -25564,12 +25564,12 @@
       "adds": {
         "BUF": 1
       },
-      "drops": {
-        "NYG": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "NYG": 1
+      },
       "roster_ids": [
         1
       ],
@@ -25594,12 +25594,12 @@
       "adds": {
         "13297": 6
       },
-      "drops": {
-        "12498": 6
-      },
       "consenter_ids": [
         6
       ],
+      "drops": {
+        "12498": 6
+      },
       "roster_ids": [
         6
       ],
@@ -25624,10 +25624,10 @@
       "adds": {
         "12718": 6
       },
-      "drops": null,
       "consenter_ids": [
         6
       ],
+      "drops": null,
       "roster_ids": [
         6
       ],
@@ -25645,12 +25645,12 @@
       "creator": "832502005837729792",
       "transaction_id": "1425872582996955136",
       "adds": null,
-      "drops": {
-        "7561": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "7561": 1
+      },
       "roster_ids": [
         1
       ],
@@ -25675,12 +25675,12 @@
       "adds": {
         "12504": 2
       },
-      "drops": {
-        "13150": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "13150": 2
+      },
       "roster_ids": [
         2
       ],
@@ -25705,12 +25705,12 @@
       "adds": {
         "7839": 2
       },
-      "drops": {
-        "11655": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "11655": 2
+      },
       "roster_ids": [
         2
       ],
@@ -25735,12 +25735,12 @@
       "adds": {
         "12542": 11
       },
-      "drops": {
-        "NE": 11
-      },
       "consenter_ids": [
         11
       ],
+      "drops": {
+        "NE": 11
+      },
       "roster_ids": [
         11
       ],
@@ -25760,10 +25760,10 @@
       "adds": {
         "11579": 7
       },
-      "drops": null,
       "consenter_ids": [
         7
       ],
+      "drops": null,
       "roster_ids": [
         7
       ],
@@ -25783,10 +25783,10 @@
       "adds": {
         "12491": 1
       },
-      "drops": null,
       "consenter_ids": [
         1
       ],
+      "drops": null,
       "roster_ids": [
         1
       ],
@@ -25806,12 +25806,12 @@
       "adds": {
         "3286": 1
       },
-      "drops": {
-        "12718": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "12718": 1
+      },
       "roster_ids": [
         1
       ],
@@ -25829,12 +25829,12 @@
       "creator": "832502005837729792",
       "transaction_id": "1424804627127316480",
       "adds": null,
-      "drops": {
-        "8129": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "8129": 1
+      },
       "roster_ids": [
         1
       ],
@@ -25852,12 +25852,12 @@
       "creator": "856393588634943488",
       "transaction_id": "1424258747324182528",
       "adds": null,
-      "drops": {
-        "4017": 4
-      },
       "consenter_ids": [
         4
       ],
+      "drops": {
+        "4017": 4
+      },
       "roster_ids": [
         4
       ],
@@ -25875,12 +25875,12 @@
       "creator": "856393588634943488",
       "transaction_id": "1424258685600813056",
       "adds": null,
-      "drops": {
-        "6039": 4
-      },
       "consenter_ids": [
         4
       ],
+      "drops": {
+        "6039": 4
+      },
       "roster_ids": [
         4
       ],
@@ -25900,10 +25900,10 @@
       "adds": {
         "11729": 11
       },
-      "drops": null,
       "consenter_ids": [
         11
       ],
+      "drops": null,
       "roster_ids": [
         11
       ],
@@ -25923,12 +25923,12 @@
       "adds": {
         "11557": 8
       },
-      "drops": {
-        "13394": 8
-      },
       "consenter_ids": [
         8
       ],
+      "drops": {
+        "13394": 8
+      },
       "roster_ids": [
         8
       ],
@@ -25948,12 +25948,12 @@
       "adds": {
         "NYG": 1
       },
-      "drops": {
-        "CLE": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "CLE": 1
+      },
       "roster_ids": [
         1
       ],
@@ -25973,12 +25973,12 @@
       "adds": {
         "6130": 6
       },
-      "drops": {
-        "11435": 6
-      },
       "consenter_ids": [
         6
       ],
+      "drops": {
+        "11435": 6
+      },
       "roster_ids": [
         6
       ],
@@ -25998,12 +25998,12 @@
       "adds": {
         "DET": 6
       },
-      "drops": {
-        "NYJ": 6
-      },
       "consenter_ids": [
         6
       ],
+      "drops": {
+        "NYJ": 6
+      },
       "roster_ids": [
         6
       ],
@@ -27884,12 +27884,12 @@
       "adds": {
         "12185": 7
       },
-      "drops": {
-        "2747": 7
-      },
       "consenter_ids": [
         7
       ],
+      "drops": {
+        "2747": 7
+      },
       "roster_ids": [
         7
       ],
@@ -27914,12 +27914,12 @@
       "adds": {
         "11577": 7
       },
-      "drops": {
-        "4037": 7
-      },
       "consenter_ids": [
         7
       ],
+      "drops": {
+        "4037": 7
+      },
       "roster_ids": [
         7
       ],
@@ -27944,10 +27944,10 @@
       "adds": {
         "13264": 1
       },
-      "drops": null,
       "consenter_ids": [
         1
       ],
+      "drops": null,
       "roster_ids": [
         1
       ],
@@ -27972,12 +27972,12 @@
       "adds": {
         "13264": 8
       },
-      "drops": {
-        "9508": 8
-      },
       "consenter_ids": [
         8
       ],
+      "drops": {
+        "9508": 8
+      },
       "roster_ids": [
         8
       ],
@@ -28002,12 +28002,12 @@
       "adds": {
         "4018": 1
       },
-      "drops": {
-        "11575": 1
-      },
       "consenter_ids": [
         1
       ],
+      "drops": {
+        "11575": 1
+      },
       "roster_ids": [
         1
       ],
@@ -28032,10 +28032,10 @@
       "adds": {
         "11577": 1
       },
-      "drops": null,
       "consenter_ids": [
         1
       ],
+      "drops": null,
       "roster_ids": [
         1
       ],
@@ -28055,12 +28055,12 @@
       "adds": {
         "1166": 8
       },
-      "drops": {
-        "12718": 8
-      },
       "consenter_ids": [
         8
       ],
+      "drops": {
+        "12718": 8
+      },
       "roster_ids": [
         8
       ],
@@ -28080,12 +28080,12 @@
       "adds": {
         "2505": 7
       },
-      "drops": {
-        "9482": 7
-      },
       "consenter_ids": [
         7
       ],
+      "drops": {
+        "9482": 7
+      },
       "roster_ids": [
         7
       ],
@@ -28105,12 +28105,12 @@
       "adds": {
         "ARI": 2
       },
-      "drops": {
-        "CAR": 2
-      },
       "consenter_ids": [
         2
       ],
+      "drops": {
+        "CAR": 2
+      },
       "roster_ids": [
         2
       ],
@@ -28130,12 +28130,12 @@
       "adds": {
         "9757": 10
       },
-      "drops": {
-        "11729": 10
-      },
       "consenter_ids": [
         10
       ],
+      "drops": {
+        "11729": 10
+      },
       "roster_ids": [
         10
       ],
@@ -28155,10 +28155,10 @@
       "adds": {
         "13277": 11
       },
-      "drops": null,
       "consenter_ids": [
         11
       ],
+      "drops": null,
       "roster_ids": [
         11
       ],
@@ -28178,12 +28178,12 @@
       "adds": {
         "CHI": 11
       },
-      "drops": {
-        "CIN": 11
-      },
       "consenter_ids": [
         11
       ],
+      "drops": {
+        "CIN": 11
+      },
       "roster_ids": [
         11
       ],
@@ -28470,12 +28470,12 @@
       "adds": {
         "12487": 3
       },
-      "consenter_ids": [
-        3
-      ],
       "drops": {
         "12502": 3
       },
+      "consenter_ids": [
+        3
+      ],
       "roster_ids": [
         3
       ],
@@ -28500,12 +28500,12 @@
       "adds": {
         "11435": 6
       },
-      "consenter_ids": [
-        6
-      ],
       "drops": {
         "6865": 6
       },
+      "consenter_ids": [
+        6
+      ],
       "roster_ids": [
         6
       ],
@@ -28525,12 +28525,12 @@
       "adds": {
         "7571": 1
       },
-      "consenter_ids": [
-        1
-      ],
       "drops": {
         "4177": 1
       },
+      "consenter_ids": [
+        1
+      ],
       "roster_ids": [
         1
       ],
@@ -28550,10 +28550,10 @@
       "adds": {
         "4993": 8
       },
+      "drops": null,
       "consenter_ids": [
         8
       ],
-      "drops": null,
       "roster_ids": [
         8
       ],
@@ -28573,12 +28573,12 @@
       "adds": {
         "4454": 8
       },
-      "consenter_ids": [
-        8
-      ],
       "drops": {
         "12485": 8
       },
+      "consenter_ids": [
+        8
+      ],
       "roster_ids": [
         8
       ],
@@ -28598,10 +28598,10 @@
       "adds": {
         "6130": 11
       },
+      "drops": null,
       "consenter_ids": [
         11
       ],
-      "drops": null,
       "roster_ids": [
         11
       ],
@@ -28626,12 +28626,12 @@
       "adds": {
         "GB": 6
       },
-      "consenter_ids": [
-        6
-      ],
       "drops": {
         "MIN": 6
       },
+      "consenter_ids": [
+        6
+      ],
       "roster_ids": [
         6
       ],
@@ -28651,12 +28651,12 @@
       "adds": {
         "11729": 10
       },
-      "consenter_ids": [
-        10
-      ],
       "drops": {
         "11237": 10
       },
+      "consenter_ids": [
+        10
+      ],
       "roster_ids": [
         10
       ],
@@ -28676,12 +28676,12 @@
       "adds": {
         "13545": 11
       },
-      "consenter_ids": [
-        11
-      ],
       "drops": {
         "12487": 11
       },
+      "consenter_ids": [
+        11
+      ],
       "roster_ids": [
         11
       ],
@@ -28701,12 +28701,12 @@
       "adds": {
         "12493": 11
       },
-      "consenter_ids": [
-        11
-      ],
       "drops": {
         "9506": 11
       },
+      "consenter_ids": [
+        11
+      ],
       "roster_ids": [
         11
       ],
@@ -28726,12 +28726,12 @@
       "adds": {
         "NE": 11
       },
-      "consenter_ids": [
-        11
-      ],
       "drops": {
         "DET": 11
       },
+      "consenter_ids": [
+        11
+      ],
       "roster_ids": [
         11
       ],
@@ -28751,10 +28751,10 @@
       "adds": {
         "4177": 1
       },
+      "drops": null,
       "consenter_ids": [
         1
       ],
-      "drops": null,
       "roster_ids": [
         1
       ],
@@ -28774,12 +28774,12 @@
       "adds": {
         "SF": 1
       },
-      "consenter_ids": [
-        1
-      ],
       "drops": {
         "GB": 1
       },
+      "consenter_ids": [
+        1
+      ],
       "roster_ids": [
         1
       ],
