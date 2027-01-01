@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:53:19.695Z",
+  "generated_at": "2027-01-01T02:46:45.905Z",
   "league_id": "1353194300984262656",
   "current_week": 17,
   "nfl_state": {
@@ -71,10 +71,7 @@
     "avatar": "9688e52e95bb30d065bc170a6dd09988",
     "company_id": null,
     "league_id": "1353194300984262656",
-    "shard": 43,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
+    "last_message_id": "1444490450810458113",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -205,17 +202,20 @@
       "pts_allow_7_13": 3,
       "st_ff": 1
     },
-    "last_message_id": "1444001914244042752",
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 43,
+    "sport": "nfl",
+    "draft_id": "1353194300996878336",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798639393915,
+    "last_message_time": 1798755870110,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1353194300996878336",
     "previous_league_id": "1228871901330296832",
     "bracket_id": 1438811909611606000,
     "bracket_overrides_id": 1438785692296568800,
@@ -980,6 +980,7 @@
       "owner_id": "856411120485912576",
       "player_map": null,
       "players": [
+        "11562",
         "11566",
         "11576",
         "11604",
@@ -991,7 +992,6 @@
         "13353",
         "13394",
         "2133",
-        "4454",
         "4983",
         "5846",
         "5850",
@@ -1009,7 +1009,7 @@
       ],
       "reserve": [
         "12540",
-        "4454"
+        "9482"
       ],
       "roster_id": 7,
       "settings": {
@@ -1323,7 +1323,7 @@
       },
       "starters": [
         "4984",
-        "4034",
+        "6806",
         "7543",
         "9997",
         "12519",
@@ -3362,7 +3362,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 3,
           "starter": false,
           "taxi": false,
@@ -3627,7 +3627,7 @@
           ],
           "team": "DET",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 3
         },
         {
@@ -5187,7 +5187,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3,
           "starter": false,
           "taxi": false,
@@ -5292,7 +5292,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 1,
           "starter": false,
           "taxi": false,
@@ -5668,7 +5668,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 3
         },
         {
@@ -5716,7 +5716,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 1
         },
         {
@@ -5844,6 +5844,7 @@
       "owner_id": "856411120485912576",
       "player_map": null,
       "players": [
+        "11562",
         "11566",
         "11576",
         "11604",
@@ -5855,7 +5856,6 @@
         "13353",
         "13394",
         "2133",
-        "4454",
         "4983",
         "5846",
         "5850",
@@ -5873,7 +5873,7 @@
       ],
       "reserve": [
         "12540",
-        "4454"
+        "9482"
       ],
       "roster_id": 7,
       "settings": {
@@ -5909,6 +5909,21 @@
         "13353"
       ],
       "player_details": [
+        {
+          "player_id": "11562",
+          "full_name": "Spencer Rattler",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 2,
+          "starter": false,
+          "taxi": false,
+          "reserve": false
+        },
         {
           "player_id": "11566",
           "full_name": "Jayden Daniels",
@@ -6075,21 +6090,6 @@
           "reserve": false
         },
         {
-          "player_id": "4454",
-          "full_name": "Kendrick Bourne",
-          "position": "WR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "years_exp": 9,
-          "starter": false,
-          "taxi": false,
-          "reserve": true
-        },
-        {
           "player_id": "4983",
           "full_name": "DJ Moore",
           "position": "WR",
@@ -6128,7 +6128,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 7,
           "starter": true,
           "taxi": false,
@@ -6252,7 +6252,7 @@
           "years_exp": 3,
           "starter": false,
           "taxi": false,
-          "reserve": false
+          "reserve": true
         },
         {
           "player_id": "9756",
@@ -6334,7 +6334,7 @@
           ],
           "team": "GB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "years_exp": 7
         },
         {
@@ -6424,6 +6424,18 @@
       ],
       "bench_details": [
         {
+          "player_id": "11562",
+          "full_name": "Spencer Rattler",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null,
+          "years_exp": 2
+        },
+        {
           "player_id": "11576",
           "full_name": "Braelon Allen",
           "position": "RB",
@@ -6506,18 +6518,6 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 4
-        },
-        {
-          "player_id": "9482",
-          "full_name": "Michael Mayer",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "LV",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "years_exp": 3
         },
         {
           "player_id": "9756",
@@ -6608,16 +6608,16 @@
           "years_exp": 1
         },
         {
-          "player_id": "4454",
-          "full_name": "Kendrick Bourne",
-          "position": "WR",
+          "player_id": "9482",
+          "full_name": "Michael Mayer",
+          "position": "TE",
           "fantasy_positions": [
-            "WR"
+            "TE"
           ],
-          "team": "ARI",
+          "team": "LV",
           "status": "Inactive",
           "injury_status": "IR",
-          "years_exp": 9
+          "years_exp": 3
         }
       ]
     },
@@ -8271,7 +8271,7 @@
           ],
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1,
           "starter": true,
           "taxi": false,
@@ -8597,7 +8597,7 @@
           ],
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 1
         },
         {
@@ -8929,7 +8929,7 @@
       },
       "starters": [
         "4984",
-        "4034",
+        "6806",
         "7543",
         "9997",
         "12519",
@@ -9103,9 +9103,9 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Doubtful",
           "years_exp": 9,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -9165,7 +9165,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 6,
-          "starter": false,
+          "starter": true,
           "taxi": false,
           "reserve": false
         },
@@ -9304,16 +9304,16 @@
           "years_exp": 8
         },
         {
-          "player_id": "4034",
-          "full_name": "Christian McCaffrey",
+          "player_id": "6806",
+          "full_name": "J.K. Dobbins",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "SF",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null,
-          "years_exp": 9
+          "years_exp": 6
         },
         {
           "player_id": "7543",
@@ -9474,6 +9474,18 @@
           "years_exp": 11
         },
         {
+          "player_id": "4034",
+          "full_name": "Christian McCaffrey",
+          "position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "team": "SF",
+          "status": "Active",
+          "injury_status": "Doubtful",
+          "years_exp": 9
+        },
+        {
           "player_id": "5872",
           "full_name": "Deebo Samuel Sr.",
           "position": "WR",
@@ -9484,18 +9496,6 @@
           "status": "Active",
           "injury_status": "Questionable",
           "years_exp": 7
-        },
-        {
-          "player_id": "6806",
-          "full_name": "J.K. Dobbins",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": null,
-          "years_exp": 6
         },
         {
           "player_id": "7002",
@@ -10669,7 +10669,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Doubtful",
       "years_exp": 9
     },
     "4035": {
@@ -11149,7 +11149,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 7
     },
     "5859": {
@@ -11545,7 +11545,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 6
     },
     "7523": {
@@ -12265,7 +12265,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 3
     },
     "9224": {
@@ -12781,7 +12781,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 3
     },
     "11533": {
@@ -12840,6 +12840,18 @@
         "QB"
       ],
       "team": "CHI",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 2
+    },
+    "11562": {
+      "player_id": "11562",
+      "full_name": "Spencer Rattler",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "NO",
       "status": "Active",
       "injury_status": null,
       "years_exp": 2
@@ -13645,7 +13657,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 1
     },
     "12496": {
@@ -14102,7 +14114,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 1
     },
     "12641": {
@@ -16568,18 +16580,6 @@
       "years_exp": 1
     },
     {
-      "player_id": "11562",
-      "full_name": "Spencer Rattler",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "NO",
-      "status": "Active",
-      "injury_status": null,
-      "years_exp": 2
-    },
-    {
       "player_id": "10857",
       "full_name": "Stetson Bennett IV",
       "position": "QB",
@@ -19000,7 +19000,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 0
     },
     {
@@ -19506,6 +19506,18 @@
       "status": "Active",
       "injury_status": null,
       "years_exp": 1
+    },
+    {
+      "player_id": "9483",
+      "full_name": "Zack Kuntz",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "team": "DAL",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 3
     },
     {
       "player_id": "8799",
@@ -20056,7 +20068,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 6
     },
     {
@@ -20247,6 +20259,18 @@
         "WR"
       ],
       "team": "NO",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 1
+    },
+    {
+      "player_id": "12909",
+      "full_name": "Eli Pancol",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "DAL",
       "status": "Active",
       "injury_status": null,
       "years_exp": 1
@@ -20524,7 +20548,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 6
     },
     {
@@ -20658,18 +20682,6 @@
       "status": "Active",
       "injury_status": null,
       "years_exp": 4
-    },
-    {
-      "player_id": "10225",
-      "full_name": "Jonathan Mingo",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "DAL",
-      "status": "Active",
-      "injury_status": "IR",
-      "years_exp": 3
     },
     {
       "player_id": "13325",
@@ -21116,6 +21128,18 @@
       "years_exp": 0
     },
     {
+      "player_id": "11068",
+      "full_name": "Mitch Tinsley",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "CIN",
+      "status": "Active",
+      "injury_status": null,
+      "years_exp": 3
+    },
+    {
       "player_id": "13199",
       "full_name": "Montorie Foster Jr.",
       "position": "WR",
@@ -21196,7 +21220,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "years_exp": 3
     },
     {
@@ -21740,7 +21764,7 @@
       "years_exp": 9
     }
   ],
-  "waiver_wire_count": 539,
+  "waiver_wire_count": 540,
   "traded_picks": [
     {
       "round": 1,
@@ -21962,7 +21986,7 @@
   ],
   "current_matchups": [
     {
-      "points": 0,
+      "points": 17.7,
       "players": [
         "11579",
         "11588",
@@ -22011,7 +22035,7 @@
         0,
         0,
         0,
-        0,
+        17.7,
         0,
         0,
         0,
@@ -22027,7 +22051,7 @@
         "5849": 0,
         "5859": 0,
         "7021": 0,
-        "7564": 0,
+        "7564": 17.7,
         "8130": 0,
         "8132": 0,
         "9225": 0,
@@ -22048,7 +22072,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 4.9,
       "players": [
         "11632",
         "11646",
@@ -22095,7 +22119,7 @@
       "starters_points": [
         0,
         0,
-        0,
+        4.9,
         0,
         0,
         0,
@@ -22113,7 +22137,7 @@
         "7525": 0,
         "7547": 0,
         "8131": 0,
-        "9224": 0,
+        "9224": 4.9,
         "11632": 0,
         "11646": 0,
         "11655": 0,
@@ -22134,7 +22158,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 13.9,
       "players": [
         "10229",
         "11560",
@@ -22178,7 +22202,7 @@
         0,
         0,
         0,
-        0,
+        13.9,
         0,
         0,
         0,
@@ -22189,7 +22213,7 @@
       "players_points": {
         "5022": 0,
         "6786": 0,
-        "6801": 0,
+        "6801": 13.9,
         "6803": 0,
         "7042": 0,
         "7523": 0,
@@ -22212,7 +22236,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 21.72,
       "players": [
         "10859",
         "11581",
@@ -22254,6 +22278,7 @@
         "SF"
       ],
       "starters_points": [
+        14.72,
         0,
         0,
         0,
@@ -22261,20 +22286,19 @@
         0,
         0,
         0,
-        0,
-        0,
+        7,
         0
       ],
       "players_points": {
         "4035": 0,
         "4037": 0,
-        "4147": 0,
+        "4147": 3.4,
         "4663": 0,
         "5947": 0,
         "6130": 0,
-        "6770": 0,
+        "6770": 14.72,
         "7526": 0,
-        "7839": 0,
+        "7839": 7,
         "8111": 0,
         "8135": 0,
         "8210": 0,
@@ -22458,6 +22482,7 @@
     {
       "points": 0,
       "players": [
+        "11562",
         "11566",
         "11576",
         "11604",
@@ -22469,7 +22494,6 @@
         "13353",
         "13394",
         "2133",
-        "4454",
         "4983",
         "5846",
         "5850",
@@ -22514,7 +22538,6 @@
       ],
       "players_points": {
         "2133": 0,
-        "4454": 0,
         "4983": 0,
         "5846": 0,
         "5850": 0,
@@ -22528,6 +22551,7 @@
         "9482": 0,
         "9756": 0,
         "9758": 0,
+        "11562": 0,
         "11566": 0,
         "11576": 0,
         "11604": 0,
@@ -22542,7 +22566,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 19.3,
       "players": [
         "11625",
         "1166",
@@ -22588,7 +22612,7 @@
       "starters_points": [
         0,
         0,
-        0,
+        19.3,
         0,
         0,
         0,
@@ -22601,7 +22625,7 @@
         "421": 0,
         "1166": 0,
         "2216": 0,
-        "3198": 0,
+        "3198": 19.3,
         "4144": 0,
         "4892": 0,
         "5045": 0,
@@ -22619,7 +22643,7 @@
         "12670": 0,
         "13270": 0,
         "13285": 0,
-        "13324": 0,
+        "13324": 9.6,
         "13414": 0,
         "13417": 0,
         "DEN": 0
@@ -22792,7 +22816,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 12.4,
       "players": [
         "11533",
         "11563",
@@ -22823,7 +22847,7 @@
       "matchup_id": 3,
       "starters": [
         "4984",
-        "4034",
+        "6806",
         "7543",
         "9997",
         "12519",
@@ -22837,7 +22861,7 @@
         0,
         0,
         0,
-        0,
+        12.4,
         0,
         0,
         0,
@@ -22859,7 +22883,7 @@
         "8154": 0,
         "8408": 0,
         "9500": 0,
-        "9997": 0,
+        "9997": 12.4,
         "11533": 0,
         "11563": 0,
         "11628": 0,
@@ -22872,7 +22896,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 3,
       "players": [
         "11539",
         "11559",
@@ -22923,13 +22947,13 @@
         0,
         0,
         0,
-        0
+        3
       ],
       "players_points": {
         "3294": 0,
         "4217": 0,
         "4972": 0,
-        "5995": 0,
+        "5995": 7.6,
         "7553": 0,
         "8121": 0,
         "9506": 0,
@@ -22946,13 +22970,38 @@
         "13282": 0,
         "13287": 0,
         "13289": 0,
-        "13293": 0,
+        "13293": 1.9,
         "13294": 0,
-        "CIN": 0
+        "CIN": 3
       }
     }
   ],
   "transactions": [
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1798755870088,
+      "settings": null,
+      "leg": 17,
+      "draft_picks": [],
+      "creator": "856411120485912576",
+      "transaction_id": "1444490450722369536",
+      "adds": {
+        "11562": 7
+      },
+      "drops": {
+        "4454": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "roster_ids": [
+        7
+      ],
+      "status_updated": 1798755870088,
+      "waiver_budget": []
+    },
     {
       "status": "complete",
       "type": "free_agent",
