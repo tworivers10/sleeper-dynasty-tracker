@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:14:18.634Z",
+  "generated_at": "2027-01-01T18:54:20.833Z",
   "league_id": "1353194300984262656",
   "current_week": 17,
   "nfl_state": {
@@ -1029,11 +1029,11 @@
       "starters": [
         "11566",
         "6790",
-        "5850",
-        "4983",
+        "8151",
+        "5846",
         "8167",
         "11604",
-        "8151",
+        "5850",
         "7611",
         "6083",
         "BUF"
@@ -3167,7 +3167,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 0,
           "starter": false,
           "taxi": true,
@@ -3212,7 +3212,7 @@
           ],
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "years_exp": 6,
           "starter": false,
           "taxi": false,
@@ -3567,7 +3567,7 @@
           ],
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "years_exp": 6
         },
         {
@@ -3653,7 +3653,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 0
         },
         {
@@ -4617,7 +4617,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "years_exp": 0,
           "starter": true,
           "taxi": false,
@@ -4677,7 +4677,7 @@
           ],
           "team": "KC",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "years_exp": 9,
           "starter": false,
           "taxi": false,
@@ -4835,7 +4835,7 @@
           ],
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "years_exp": 0
         },
         {
@@ -4993,7 +4993,7 @@
           ],
           "team": "KC",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "years_exp": 9
         },
         {
@@ -5893,11 +5893,11 @@
       "starters": [
         "11566",
         "6790",
-        "5850",
-        "4983",
+        "8151",
+        "5846",
         "8167",
         "11604",
-        "8151",
+        "5850",
         "7611",
         "6083",
         "BUF"
@@ -6098,9 +6098,9 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "years_exp": 8,
-          "starter": true,
+          "starter": false,
           "taxi": false,
           "reserve": false
         },
@@ -6115,7 +6115,7 @@
           "status": "Active",
           "injury_status": null,
           "years_exp": 7,
-          "starter": false,
+          "starter": true,
           "taxi": false,
           "reserve": false
         },
@@ -6326,28 +6326,28 @@
           "years_exp": 6
         },
         {
-          "player_id": "5850",
-          "full_name": "Josh Jacobs",
+          "player_id": "8151",
+          "full_name": "Kenneth Walker III",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "GB",
+          "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable",
-          "years_exp": 7
+          "injury_status": null,
+          "years_exp": 4
         },
         {
-          "player_id": "4983",
-          "full_name": "DJ Moore",
+          "player_id": "5846",
+          "full_name": "DK Metcalf",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "BUF",
+          "team": "PIT",
           "status": "Active",
-          "injury_status": "Questionable",
-          "years_exp": 8
+          "injury_status": null,
+          "years_exp": 7
         },
         {
           "player_id": "8167",
@@ -6374,16 +6374,16 @@
           "years_exp": 2
         },
         {
-          "player_id": "8151",
-          "full_name": "Kenneth Walker III",
+          "player_id": "5850",
+          "full_name": "Josh Jacobs",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "KC",
+          "team": "GB",
           "status": "Active",
-          "injury_status": null,
-          "years_exp": 4
+          "injury_status": "Questionable",
+          "years_exp": 7
         },
         {
           "player_id": "7611",
@@ -6484,16 +6484,16 @@
           "years_exp": 12
         },
         {
-          "player_id": "5846",
-          "full_name": "DK Metcalf",
+          "player_id": "4983",
+          "full_name": "DJ Moore",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "PIT",
+          "team": "BUF",
           "status": "Active",
-          "injury_status": null,
-          "years_exp": 7
+          "injury_status": "Out",
+          "years_exp": 8
         },
         {
           "player_id": "7600",
@@ -7703,7 +7703,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 4,
           "starter": false,
           "taxi": false,
@@ -8032,7 +8032,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 4
         },
         {
@@ -9923,7 +9923,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5,
           "starter": true,
           "taxi": false,
@@ -10084,7 +10084,7 @@
           ],
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "years_exp": 5
         },
         {
@@ -10849,7 +10849,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "years_exp": 9
     },
     "4381": {
@@ -10981,7 +10981,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 8
     },
     "4984": {
@@ -11353,7 +11353,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "years_exp": 6
     },
     "6790": {
@@ -11641,7 +11641,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 5
     },
     "7561": {
@@ -11857,7 +11857,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 4
     },
     "8121": {
@@ -14330,7 +14330,7 @@
       ],
       "team": "TEN",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 0
     },
     "13281": {
@@ -14582,7 +14582,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 0
     },
     "13324": {
@@ -14666,7 +14666,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "years_exp": 0
     },
     "13347": {
@@ -15930,18 +15930,6 @@
       "status": "Active",
       "injury_status": null,
       "years_exp": 1
-    },
-    {
-      "player_id": "3161",
-      "full_name": "Carson Wentz",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "MIN",
-      "status": "Active",
-      "injury_status": null,
-      "years_exp": 10
     },
     {
       "player_id": "11851",
@@ -18220,7 +18208,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 7
     },
     {
@@ -18748,7 +18736,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 1
     },
     {
@@ -19228,7 +19216,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "years_exp": 0
     },
     {
@@ -21764,7 +21752,7 @@
       "years_exp": 9
     }
   ],
-  "waiver_wire_count": 540,
+  "waiver_wire_count": 539,
   "traded_picks": [
     {
       "round": 1,
@@ -22515,11 +22503,11 @@
       "starters": [
         "11566",
         "6790",
-        "5850",
-        "4983",
+        "8151",
+        "5846",
         "8167",
         "11604",
-        "8151",
+        "5850",
         "7611",
         "6083",
         "BUF"
